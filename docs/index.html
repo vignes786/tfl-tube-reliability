@@ -282,7 +282,7 @@ function renderLive(live) {
   const opt = { timeZone: "Europe/London", dateStyle: "medium", timeStyle: "short" };
   const days = (b - a) / 864e5;
   $("live-range").textContent = `Since ${a.toLocaleString("en-GB", opt)}: ${live.snapshots.toLocaleString("en-GB")} snapshots over ` +
-    (days < 2 ? `${fmt(days * 24, 0)} hours` : `${fmt(days, 0)} days`) + ". Figures settle as more weeks of data come in.";
+    (days < 2 ? (Math.round(days * 24) === 1 ? "1 hour" : `${fmt(days * 24, 0)} hours`) : `${fmt(days, 0)} days`) + ". Figures settle as more weeks of data come in.";
   const tiles = $("live-tiles"); tiles.replaceChildren();
   const tile = (label, value, note) => { const d = h("div", null, "tile"); d.append(h("div", label, "label"), h("div", value, "value")); if (note) d.appendChild(h("div", note, "note")); tiles.appendChild(d); };
   const worst = live.lines[0];
