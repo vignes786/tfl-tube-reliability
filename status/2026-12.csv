@@ -1,0 +1,35 @@
+snapshot_utc,line_id,line_name,status_severity,status_description,category,is_now,valid_from,valid_to,reason
+2026-12-10T12:43:30Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2026-12-10T12:43:30Z,central,Central,6,Severe Delays,RealTime,True,2026-12-10T10:57:37Z,2026-12-11T01:29:00Z,"Central Line: Severe delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park and MINOR DELAYS on the rest of the line due to train cancellations."
+2026-12-10T12:43:30Z,central,Central,9,Minor Delays,RealTime,True,2026-12-10T10:57:37Z,2026-12-11T01:29:00Z,"Central Line: Severe delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park and MINOR DELAYS on the rest of the line due to train cancellations."
+2026-12-10T12:43:30Z,circle,Circle,10,Good Service,,True,,,
+2026-12-10T12:43:30Z,district,District,10,Good Service,,True,,,
+2026-12-10T12:43:30Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-10T12:43:30Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-10T12:43:30Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-10T12:43:30Z,northern,Northern,10,Good Service,,True,,,
+2026-12-10T12:43:30Z,piccadilly,Piccadilly,3,Part Suspended,RealTime,True,2026-12-10T06:47:33Z,2026-12-10T15:42:29Z,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.
+2026-12-10T12:43:30Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-10T12:43:30Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
+2026-12-10T12:58:31Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2026-12-10T12:58:31Z,central,Central,6,Severe Delays,RealTime,True,2026-12-10T12:46:06Z,2026-12-11T01:29:00Z,"Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route."
+2026-12-10T12:58:31Z,circle,Circle,10,Good Service,,True,,,
+2026-12-10T12:58:31Z,district,District,10,Good Service,,True,,,
+2026-12-10T12:58:31Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-10T12:58:31Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-10T12:58:31Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-10T12:58:31Z,northern,Northern,10,Good Service,,True,,,
+2026-12-10T12:58:31Z,piccadilly,Piccadilly,3,Part Suspended,RealTime,True,2026-12-10T06:47:33Z,2026-12-10T15:57:32Z,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.
+2026-12-10T12:58:31Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-10T12:58:31Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
+2026-12-10T13:08:28Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2026-12-10T13:08:28Z,central,Central,6,Severe Delays,RealTime,True,2026-12-10T12:46:06Z,2026-12-11T01:29:00Z,"Central Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Liberty line, Elizabeth line, Great Western Railway and Greater Anglia services via any reasonable route."
+2026-12-10T13:08:28Z,circle,Circle,10,Good Service,,True,,,
+2026-12-10T13:08:28Z,district,District,10,Good Service,,True,,,
+2026-12-10T13:08:28Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-10T13:08:28Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-10T13:08:28Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-10T13:08:28Z,northern,Northern,10,Good Service,,True,,,
+2026-12-10T13:08:28Z,piccadilly,Piccadilly,3,Part Suspended,RealTime,True,2026-12-10T06:47:33Z,2026-12-10T16:07:51Z,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.
+2026-12-10T13:08:28Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-10T13:08:28Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
