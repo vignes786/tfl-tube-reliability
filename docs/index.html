@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How reliable is the Tube? A live tracker and 16 years of TfL data</title>
+<meta name="description" content="A live tracker of London Underground line status, refreshed every 15 minutes, plus 16 years of TfL lost customer hours data by line and cause.">
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --ring: rgba(11,11,11,0.10);
+  --s1: #257de0; --s2: #f47230; --s1-soft: rgba(37,125,224,0.10);
+  --good: #0aac23; --warning: #fbb315; --serious: #f18a59; --critical: #dc3c3d; --neutral: #9c9c9c;
+  --seq0: #f1f6fd; --seq-hi: #0e3d7e;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink2: #9c9c9c;
+    --grid: #303030; --axis: #474747; --ring: rgba(255,255,255,0.10);
+    --s1: #338ced; --s2: #e76624; --s1-soft: rgba(51,140,237,0.14);
+    --neutral: #6b6b6b; --seq0: #1f2630; --seq-hi: #84b9f3;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 28px; line-height: 1.2; margin: 8px 0 6px; }
+h2 { font-size: 20px; margin: 40px 0 4px; }
+h3 { font-size: 15px; margin: 0 0 2px; }
+p { margin: 6px 0; }
+.lede { color: var(--ink2); max-width: 720px; }
+.sub { color: var(--ink2); font-size: 13px; margin: 0 0 10px; }
+.card { background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; padding: 16px; margin-top: 14px; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .grid2 { grid-template-columns: 1fr; } h1 { font-size: 24px; } }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 14px; }
+.tile { background: var(--surface); border: 1px solid var(--ring); border-radius: 12px; padding: 12px 14px; }
+.tile .label { color: var(--ink2); font-size: 13px; }
+.tile .value { font-size: 26px; font-weight: 600; line-height: 1.2; }
+.tile .note { color: var(--ink2); font-size: 12px; }
+.board { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; margin-top: 12px; }
+.line { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 10px;
+  background: var(--surface); border: 1px solid var(--ring); }
+.line .dot { flex: 0 0 auto; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
+  font-size: 13px; font-weight: 700; color: #fff; margin-top: 1px; }
+.line .dot.warning, .line .dot.serious { color: #0b0b0b; }
+.line .name { font-weight: 600; }
+.line .status { font-size: 13px; color: var(--ink2); }
+.line details { font-size: 12px; color: var(--ink2); margin-top: 2px; }
+.line summary { cursor: pointer; }
+svg { display: block; width: 100%; height: auto; overflow: visible; }
+svg text { fill: var(--ink2); font-size: 12px; font-family: inherit; }
+svg text.v { fill: var(--ink); }
+.tip { position: fixed; pointer-events: none; background: var(--surface); color: var(--ink);
+  border: 1px solid var(--ring); box-shadow: 0 4px 16px rgba(0,0,0,.15); border-radius: 8px; padding: 6px 10px;
+  font-size: 13px; opacity: 0; transition: opacity .1s; z-index: 10; max-width: 280px; }
+.tip strong { font-size: 15px; }
+.tip .k { color: var(--ink2); }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--grid); vertical-align: top; }
+.scroll { overflow-x: auto; }
+td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+details.tv { margin-top: 8px; font-size: 13px; }
+details.tv summary { color: var(--ink2); cursor: pointer; }
+.toggle { display: inline-flex; border: 1px solid var(--axis); border-radius: 8px; overflow: hidden; margin: 6px 0 4px; }
+.toggle button { border: 0; background: transparent; color: var(--ink2); padding: 5px 10px; font: inherit; font-size: 13px; cursor: pointer; }
+.toggle button[aria-pressed="true"] { background: var(--s1-soft); color: var(--ink); font-weight: 600; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 13px; color: var(--ink2); margin: 4px 0; }
+.legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+.callout { border-left: 3px solid var(--s1); padding: 4px 12px; margin: 12px 0; }
+.muted { color: var(--ink2); }
+footer { margin-top: 48px; color: var(--ink2); font-size: 13px; }
+a { color: var(--s1); }
+</style>
+</head>
+<body>
+<main>
+  <p class="muted" style="margin:0">London Underground reliability</p>
+  <h1>How reliable is the Tube?</h1>
+  <p class="lede">A live tracker that checks the status of every Tube line every 15 minutes, and 16 years of
+    TfL's own figures on how much time passengers lose to delays, by line and by cause.</p>
+
+  <h2>Right now</h2>
+  <p class="sub" id="now-time">Loading…</p>
+  <div class="board" id="board"></div>
+
+  <h2>Live tracker</h2>
+  <p class="sub" id="live-range"></p>
+  <div class="tiles" id="live-tiles"></div>
+  <div class="grid2">
+    <div class="card">
+      <h3>Share of service time with unplanned disruption</h3>
+      <p class="sub">Minor delays or worse that were not planned engineering work. Overnight closures excluded.</p>
+      <div id="live-lines"></div>
+    </div>
+    <div class="card">
+      <h3>What caused the disrupted time</h3>
+      <p class="sub">From the reason text in TfL's status messages, share of disrupted minutes.</p>
+      <div id="live-causes"></div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>When disruption happens</h3>
+    <p class="sub" id="heat-sub">Share of service time with unplanned disruption, by day and hour (London time).</p>
+    <div id="heatmap"></div>
+  </div>
+  <div class="card">
+    <h3>Longest disruptions so far</h3>
+    <div id="incidents"></div>
+  </div>
+
+  <h2>The long view: 2003/04 to 2018/19</h2>
+  <p class="lede">TfL measures disruption in <strong>lost customer hours</strong>: the extra time passengers spend
+    travelling because of any delay of two minutes or more. A delay at rush hour on a busy line counts for far
+    more than the same delay late at night, so it measures harm to passengers rather than the number of incidents.
+    TfL changed the method in 2019 and stopped publishing it in 2020, so 2018/19 is the last comparable year.</p>
+  <div class="tiles" id="hist-tiles"></div>
+  <div class="card">
+    <h3>Lost customer hours per year, all lines</h3>
+    <p class="sub" id="trend-sub"></p>
+    <div id="trend"></div>
+  </div>
+  <div class="card">
+    <h3>Lost customer hours by line, <span id="win"></span></h3>
+    <div class="toggle" role="group" aria-label="Measure">
+      <button type="button" data-k="lch_per_1000_train_km" aria-pressed="true">Per 1,000 train-km</button>
+      <button type="button" data-k="lch_m_per_year" aria-pressed="false">Total per year</button>
+    </div>
+    <p class="sub" id="lines-sub"></p>
+    <div id="hist-lines"></div>
+  </div>
+  <div class="card">
+    <h3>What causes the lost time, then and now</h3>
+    <div class="legend"><span><i style="background:var(--s2)"></i><span id="lg-early"></span></span>
+      <span><i style="background:var(--s1)"></i><span id="lg-recent"></span></span></div>
+    <p class="sub">All lines, average lost customer hours per year (millions).</p>
+    <div id="causes"></div>
+  </div>
+  <div class="card">
+    <h3>The worst four-week periods</h3>
+    <p class="sub">TfL reports in 13 four-week periods a year. Main cause = the cause code with the most lost hours that period.</p>
+    <div id="worst"></div>
+  </div>
+  <div class="card" id="post"></div>
+
+  <h2>How this works</h2>
+  <div class="card">
+    <p><strong>Live tracker.</strong> A GitHub Actions job calls the TfL Unified API (<code>/Line/Mode/tube/Status</code>)
+      every 15 minutes and stores a snapshot. Each snapshot counts for the time until the next one (capped at 20
+      minutes, so a missed run is not stretched over hours). A line's state is its worst current status. Delays and
+      suspensions TfL tags as planned work count as planned, not unplanned. An incident is a run of consecutive
+      disrupted snapshots.</p>
+    <p><strong>Limits.</strong> A status is TfL's label, not a measured delay: "Minor delays" covers a lot of ground.
+      GitHub's scheduler can run late or skip runs at busy times; coverage is shown above. Causes come from free text
+      and some messages give none.</p>
+    <p><strong>History.</strong> TfL's LU Performance Data Almanac (London Datastore, Open Government Licence v2.0).
+      Every headline figure is recomputed a second way in SQL and reconciled against TfL's other published workbook;
+      see <a href="https://github.com/vignes786/tfl-tube-reliability/blob/main/reports/verification.md">the verification report</a>.</p>
+  </div>
+  <footer>Built by Vigneswaran Vimal Kumar · <a href="https://github.com/vignes786/tfl-tube-reliability">Code on GitHub</a> ·
+    Contains TfL data (Powered by TfL Open Data). Not affiliated with or endorsed by TfL.</footer>
+</main>
+<div class="tip" id="tip" role="status"></div>
+<script>
+"use strict";
+const NS = "http://www.w3.org/2000/svg";
+const $ = (id) => document.getElementById(id);
+const fmt = (v, d = 1) => Number(v).toLocaleString("en-GB", { minimumFractionDigits: d, maximumFractionDigits: d });
+const DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+
+function el(tag, attrs = {}, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+function txt(parent, x, y, s, attrs = {}) { const t = el("text", { x, y, ...attrs }, parent); t.textContent = s; return t; }
+function h(tag, text, cls) { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; }
+
+// One tooltip for the page. rows: [[value, label], ...]; values lead.
+const tip = $("tip");
+function bindTip(target, title, rows) {
+  const show = (ev) => {
+    tip.replaceChildren();
+    tip.appendChild(h("div", title, "k"));
+    for (const [v, k] of rows) { const d = h("div"); d.appendChild(h("strong", v)); d.appendChild(document.createTextNode(" " + k)); tip.appendChild(d); }
+    const r = target.getBoundingClientRect();
+    const x = ev && ev.clientX ? ev.clientX : r.left + r.width / 2, y = ev && ev.clientY ? ev.clientY : r.top;
+    tip.style.left = Math.min(x + 12, innerWidth - 290) + "px"; tip.style.top = (y + 14) + "px"; tip.style.opacity = 1;
+  };
+  target.addEventListener("pointermove", show); target.addEventListener("focus", show);
+  target.addEventListener("pointerleave", () => tip.style.opacity = 0); target.addEventListener("blur", () => tip.style.opacity = 0);
+  target.setAttribute("tabindex", "0");
+}
+
+function tableView(parent, head, rows, numeric = []) {
+  const d = h("details"); d.className = "tv"; d.appendChild(h("summary", "Show as a table"));
+  const t = h("table"), tr = h("tr");
+  head.forEach((c, i) => { const th = h("th", c); if (numeric.includes(i)) th.className = "n"; tr.appendChild(th); });
+  t.appendChild(tr);
+  for (const r of rows) { const row = h("tr"); r.forEach((c, i) => { const td = h("td", c); if (numeric.includes(i)) td.className = "n"; row.appendChild(td); }); t.appendChild(row); }
+  const wrap = h("div", null, "scroll"); wrap.appendChild(t); d.appendChild(wrap); parent.appendChild(d);
+}
+
+// Horizontal ranked bars. items: [{label, value, tipRows}], fmtv: value -> label text
+function barChart(parent, items, fmtv, opts = {}) {
+  parent.replaceChildren();
+  const W = widthOf(parent), rowH = 26, left = Math.min(opts.left || 120, W * 0.42), right = 54, top = 4;
+  const H = top + items.length * rowH + 22;
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": opts.aria || "bar chart" }, parent);
+  const max = opts.max || Math.max(...items.map(d => d.value), 1e-9);
+  const x = (v) => left + (W - left - right) * v / max;
+  for (const t of niceTicks(max, 4)) {
+    el("line", { x1: x(t), x2: x(t), y1: top, y2: H - 20, stroke: "var(--grid)" }, svg);
+    txt(svg, x(t), H - 6, opts.tick ? opts.tick(t) : t, { "text-anchor": "middle" });
+  }
+  items.forEach((d, i) => {
+    const y = top + i * rowH + 4, bh = 16, w = Math.max(x(d.value) - left, d.value > 0 ? 2 : 0);
+    txt(svg, left - 8, y + 12, d.label, { "text-anchor": "end" });
+    const g = el("g", {}, svg);
+    el("rect", { x: left, y: y - 3, width: W - left, height: rowH - 2, fill: "transparent" }, g);
+    if (w > 0) el("path", { d: roundedBar(left, y, w, bh, 4), fill: d.color || "var(--s1)" }, g);
+    txt(g, left + w + 5, y + 12, fmtv(d.value), { class: "v" });
+    bindTip(g, d.label, d.tipRows || [[fmtv(d.value), ""]]);
+  });
+  el("line", { x1: left, x2: left, y1: top, y2: H - 20, stroke: "var(--axis)" }, svg);
+}
+// Charts are drawn at the container's real pixel width, so text stays 12px on every screen.
+function widthOf(node) { return Math.max(300, Math.floor(node.getBoundingClientRect().width || 480)); }
+
+function roundedBar(x, y, w, hgt, r) {
+  r = Math.min(r, w);
+  return `M${x},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + hgt - r}Q${x + w},${y + hgt} ${x + w - r},${y + hgt}H${x}Z`;
+}
+function niceTicks(max, n) {
+  const raw = max / n, mag = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / mag;
+  const step = (f <= 1 ? 1 : f <= 2 ? 2 : f <= 5 ? 5 : 10) * mag;
+  const out = []; for (let v = 0; v <= max + 1e-9; v += step) out.push(+v.toFixed(10)); return out;
+}
+
+const STATUS = {
+  good: ["good", "✓"], minor_delays: ["warning", "!"], severe_delays: ["serious", "!"], reduced_service: ["warning", "!"],
+  part_suspended: ["serious", "✕"], suspended: ["critical", "✕"], closed: ["neutral", "–"], part_closure: ["neutral", "–"],
+  planned_closure: ["neutral", "–"], service_closed: ["neutral", "☾"], special_service: ["warning", "!"], other: ["neutral", "i"],
+};
+const SEV = { 10: "good", 18: "good", 19: "good", 9: "minor_delays", 17: "minor_delays", 6: "severe_delays", 7: "reduced_service",
+  14: "reduced_service", 3: "part_suspended", 2: "suspended", 16: "suspended", 1: "closed", 4: "planned_closure", 5: "part_closure",
+  11: "part_closure", 20: "service_closed", 0: "special_service" };
+const RANK = ["suspended", "closed", "part_suspended", "severe_delays", "reduced_service", "minor_delays", "planned_closure",
+  "part_closure", "special_service", "other", "good", "service_closed"];
+
+function renderNow(live) {
+  const t = new Date(live.last_snapshot_utc);
+  $("now-time").textContent = "Status at " + t.toLocaleString("en-GB", { timeZone: "Europe/London", dateStyle: "medium", timeStyle: "short" }) +
+    " London time. Updated every 15 minutes.";
+  const by = {};
+  for (const s of live.now) {
+    const state = SEV[s.severity] || "other";
+    (by[s.line_id] ||= { line: s.line, items: [] }).items.push({ ...s, state });
+  }
+  const board = $("board"); board.replaceChildren();
+  const lines = Object.values(by).sort((a, b) => a.line.localeCompare(b.line));
+  for (const l of lines) {
+    l.items.sort((a, b) => RANK.indexOf(a.state) - RANK.indexOf(b.state));
+    const worst = l.items[0], [cls, icon] = STATUS[worst.state] || STATUS.other;
+    const card = h("div", null, "line");
+    const dot = h("span", icon, "dot " + cls); dot.style.background = `var(--${cls})`; dot.setAttribute("aria-hidden", "true");
+    const body = h("div");
+    body.appendChild(h("div", l.line, "name"));
+    body.appendChild(h("div", [...new Set(l.items.map(i => i.status))].join(", "), "status"));
+    const reason = l.items.find(i => i.reason)?.reason;
+    if (reason) { const d = h("details"); d.appendChild(h("summary", "Details")); d.appendChild(h("div", reason)); body.appendChild(d); }
+    card.append(dot, body); board.appendChild(card);
+  }
+}
+
+function renderLive(live) {
+  const a = new Date(live.first_snapshot_utc), b = new Date(live.last_snapshot_utc);
+  const opt = { timeZone: "Europe/London", dateStyle: "medium", timeStyle: "short" };
+  const days = (b - a) / 864e5;
+  $("live-range").textContent = `Since ${a.toLocaleString("en-GB", opt)}: ${live.snapshots.toLocaleString("en-GB")} snapshots over ` +
+    (days < 2 ? `${fmt(days * 24, 0)} hours` : `${fmt(days, 0)} days`) + ". Figures settle as more weeks of data come in.";
+  const tiles = $("live-tiles"); tiles.replaceChildren();
+  const tile = (label, value, note) => { const d = h("div", null, "tile"); d.append(h("div", label, "label"), h("div", value, "value")); if (note) d.appendChild(h("div", note, "note")); tiles.appendChild(d); };
+  const worst = live.lines[0];
+  tile("Network service time disrupted", fmt(live.network_pct_unplanned) + "%", "all lines, unplanned");
+  tile("Most disrupted line", worst.line, fmt(worst.pct_unplanned) + "% of its service time");
+  tile("Disruptions logged", live.lines.reduce((s, l) => s + l.incidents, 0).toLocaleString("en-GB"), "runs of disrupted snapshots");
+  tile("Data coverage", live.coverage_pct == null ? "–" : fmt(live.coverage_pct, 0) + "%", "of expected 15-minute snapshots");
+
+  barChart($("live-lines"), live.lines.map(l => ({ label: l.line, value: l.pct_unplanned,
+    tipRows: [[fmt(l.pct_unplanned) + "%", "of service time disrupted"], [fmt(l.pct_severe_or_worse) + "%", "severe delays or suspended"],
+      [String(l.incidents), "disruptions"], [fmt(l.hours_observed, 0) + " h", "observed in service"]] })),
+    v => fmt(v) + "%", { tick: t => t + "%", aria: "Share of service time with unplanned disruption by line" });
+  tableView($("live-lines"), ["Line", "% disrupted", "% severe or worse", "% planned closure", "Disruptions", "Hours observed"],
+    live.lines.map(l => [l.line, fmt(l.pct_unplanned), fmt(l.pct_severe_or_worse), fmt(l.pct_planned_closure), String(l.incidents), fmt(l.hours_observed, 0)]), [1, 2, 3, 4, 5]);
+
+  const c = Object.entries(live.causes_pct_of_disrupted_time);
+  if (c.length) {
+    barChart($("live-causes"), c.map(([k, v]) => ({ label: k, value: v, tipRows: [[fmt(v) + "%", "of disrupted minutes"]] })),
+      v => fmt(v, 0) + "%", { left: 200, tick: t => t + "%", aria: "Causes of disrupted time" });
+  } else $("live-causes").textContent = "No unplanned disruption recorded yet.";
+
+  renderHeat(live, days);
+
+  const inc = live.longest_incidents;
+  const box = $("incidents"); box.replaceChildren();
+  if (!inc.length) { box.textContent = "None yet."; return; }
+  const t = h("table"), hr = h("tr");
+  ["Line", "Started (London)", "Length", "Worst status", "Cause"].forEach((s, i) => { const th = h("th", s); if (i == 2) th.className = "n"; hr.appendChild(th); });
+  t.appendChild(hr);
+  for (const r of inc) {
+    const tr = h("tr");
+    const len = r.minutes >= 90 ? fmt(r.minutes / 60, 1) + " h" : r.minutes + " min";
+    [r.line, new Date(r.start_utc).toLocaleString("en-GB", opt), len, r.worst.replace(/_/g, " "), r.cause].forEach((s, i) => { const td = h("td", s); if (i == 2) td.className = "n"; tr.appendChild(td); });
+    t.appendChild(tr);
+  }
+  const wrap = h("div", null, "scroll"); wrap.appendChild(t); box.appendChild(wrap);
+}
+
+function renderHeat(live, days) {
+  const box = $("heatmap"); box.replaceChildren();
+  $("heat-sub").textContent = "Share of service time with unplanned disruption, by day and hour (London time).";
+  if (days < 7) {
+    $("heat-sub").textContent += ` This needs at least a week of data to mean anything; the tracker has ${fmt(days, 1)} days so far.`;
+  }
+  const cells = live.heatmap_pct_unplanned;
+  const W = widthOf(box), left = 40, top = 18, cw = (W - left) / 24, ch = W < 500 ? 16 : 22, H = top + 7 * ch + 4;
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Heatmap of disruption by weekday and hour" }, box);
+  const max = Math.max(5, ...cells.map(c => c[2]));
+  const have = new Map(cells.map(c => [c[0] + "-" + c[1], c[2]]));
+  for (let hr = 0; hr < 24; hr += W < 500 ? 6 : 3) txt(svg, left + hr * cw + cw / 2, 12, String(hr).padStart(2, "0") + ":00", { "text-anchor": "middle" });
+  for (let d = 0; d < 7; d++) {
+    txt(svg, left - 6, top + d * ch + 15, DAYS[d], { "text-anchor": "end" });
+    for (let hr = 0; hr < 24; hr++) {
+      const v = have.get(d + "-" + hr);
+      const r = el("rect", { x: left + hr * cw + 1, y: top + d * ch + 1, width: cw - 2, height: ch - 2, rx: 3,
+        fill: v == null ? "var(--grid)" : `color-mix(in oklab, var(--seq-hi) ${Math.round(100 * v / max)}%, var(--seq0))` }, svg);
+      bindTip(r, `${DAYS[d]} ${String(hr).padStart(2, "0")}:00–${String(hr + 1).padStart(2, "0")}:00`,
+        [[v == null ? "no data" : fmt(v) + "%", v == null ? "" : "of service time disrupted"]]);
+    }
+  }
+  const lg = h("div", `Lighter = less disruption, darker = more (darkest = ${fmt(max, 0)}%). Grey = no service or no data yet.`, "sub");
+  box.appendChild(lg);
+}
+
+function renderHistory(hist) {
+  const hd = hist.headline, ps = hist.postscript_2019_20;
+  const tiles = $("hist-tiles"); tiles.replaceChildren();
+  const tile = (label, value, note) => { const d = h("div", null, "tile"); d.append(h("div", label, "label"), h("div", value, "value")); if (note) d.appendChild(h("div", note, "note")); tiles.appendChild(d); };
+  const recent = hist.lines_recent, central = recent.find(l => l.line === "Central");
+  const perkm = [...recent].sort((a, b) => b.lch_per_1000_train_km - a.lch_per_1000_train_km)[0];
+  tile("Lost customer hours " + hd.first_year, fmt(hd.first_year_lch_m) + "m", "all lines");
+  tile("Lost customer hours " + hd.last_year, fmt(hd.last_year_lch_m) + "m", `${fmt(100 * (hd.last_year_lch_m / hd.first_year_lch_m - 1), 0)}% vs ${hd.first_year}`);
+  tile("Biggest share", "Central", `${fmt(central.share_pct, 0)}% of all lost hours, ${hist.recent_window}`);
+  tile("Worst per train-km", perkm.line, `${fmt(perkm.lch_per_1000_train_km, 0)} lost hours per 1,000 km`);
+
+  // Trend line
+  const yrs = hist.years, v = hist.network_annual_lch_m;
+  const box = $("trend"); box.replaceChildren();
+  const W = widthOf(box), H = W < 500 ? 220 : 260, l = 44, r = 16, t = 16, b = 28;
+  const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Lost customer hours per year, line chart" }, box);
+  const max = Math.ceil(Math.max(...v) / 10) * 10;
+  const X = i => l + (W - l - r) * i / (yrs.length - 1), Y = val => t + (H - t - b) * (1 - val / max);
+  for (const tk of niceTicks(max, 4)) { el("line", { x1: l, x2: W - r, y1: Y(tk), y2: Y(tk), stroke: "var(--grid)" }, svg); txt(svg, l - 6, Y(tk) + 4, tk + "m", { "text-anchor": "end" }); }
+  el("line", { x1: l, x2: W - r, y1: Y(0), y2: Y(0), stroke: "var(--axis)" }, svg);
+  const every = W < 500 ? 5 : 3;
+  yrs.forEach((y, i) => { if (i % every === 0 || i === yrs.length - 1) txt(svg, X(i), H - 8, y, { "text-anchor": "middle" }); });
+  el("path", { d: v.map((val, i) => `${i ? "L" : "M"}${X(i)},${Y(val)}`).join(""), fill: "none", stroke: "var(--s1)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" }, svg);
+  const cross = el("line", { y1: t, y2: H - b, stroke: "var(--axis)", opacity: 0 }, svg);
+  v.forEach((val, i) => el("circle", { cx: X(i), cy: Y(val), r: 4, fill: "var(--s1)", stroke: "var(--surface)", "stroke-width": 2 }, svg));
+  const pk = yrs.indexOf("2005/06");
+  if (W >= 500) txt(svg, X(0), Y(v[0]) - 10, fmt(v[0]) + "m", { class: "v", "text-anchor": "middle" });
+  txt(svg, X(pk) + 8, Y(v[pk]) + 4, fmt(v[pk]) + "m, July 2005 bombings", { class: "v" });
+  txt(svg, X(yrs.length - 1) - 4, Y(v[yrs.length - 1]) - 10, fmt(v[yrs.length - 1]) + "m", { class: "v", "text-anchor": "end" });
+  const hit = el("rect", { x: l, y: t, width: W - l - r, height: H - t - b, fill: "transparent" }, svg);
+  hit.addEventListener("pointermove", ev => {
+    const p = svg.createSVGPoint(); p.x = ev.clientX; p.y = ev.clientY;
+    const loc = p.matrixTransform(svg.getScreenCTM().inverse());
+    const i = Math.max(0, Math.min(yrs.length - 1, Math.round((loc.x - l) / ((W - l - r) / (yrs.length - 1)))));
+    cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("opacity", 1);
+    tip.replaceChildren(h("div", yrs[i], "k")); const d = h("div"); d.append(h("strong", fmt(v[i], 2) + "m"), document.createTextNode(" lost customer hours")); tip.appendChild(d);
+    tip.style.left = Math.min(ev.clientX + 12, innerWidth - 290) + "px"; tip.style.top = ev.clientY + 14 + "px"; tip.style.opacity = 1;
+  });
+  hit.addEventListener("pointerleave", () => { cross.setAttribute("opacity", 0); tip.style.opacity = 0; });
+  const after = v.slice(yrs.indexOf("2012/13"));
+  $("trend-sub").textContent = `Roughly halved between ${yrs[0]} and 2012/13, then stuck between ${fmt(Math.min(...after), 0)}m and ${fmt(Math.max(...after), 0)}m a year.`;
+  tableView(box, ["Year", "Lost customer hours (m)"], yrs.map((y, i) => [y, fmt(v[i], 2)]), [1]);
+
+  // Lines, with a measure toggle
+  $("win").textContent = hist.recent_window;
+  const subs = { lch_per_1000_train_km: "Lost customer hours per 1,000 train-kilometres run. Allows for the size of each line's service.",
+    lch_m_per_year: "Average lost customer hours per year, in millions. Big, busy lines naturally lose more." };
+  const drawLines = (k) => {
+    $("lines-sub").textContent = subs[k] + " Circle and Hammersmith & City are reported together.";
+    const items = [...recent].sort((a, b) => b[k] - a[k]).map(d => ({ label: d.line, value: d[k], tipRows: [
+      [fmt(d.lch_m_per_year, 2) + "m", "lost hours a year"], [fmt(d.lch_per_1000_train_km, 0), "per 1,000 train-km"],
+      [fmt(d.share_pct, 1) + "%", "of all lost hours"], [fmt(d.pct_scheduled_km_run, 1) + "%", "of scheduled km run"]] }));
+    barChart($("hist-lines"), items, k === "lch_m_per_year" ? (x => fmt(x, 1) + "m") : (x => fmt(x, 0)), { aria: "Lost customer hours by line" });
+    tableView($("hist-lines"), ["Line", "Lost hours a year (m)", "Per 1,000 train-km", "Share %", "% scheduled km run"],
+      recent.map(d => [d.line, fmt(d.lch_m_per_year, 2), fmt(d.lch_per_1000_train_km, 0), fmt(d.share_pct, 1), fmt(d.pct_scheduled_km_run, 1)]), [1, 2, 3, 4]);
+  };
+  document.querySelectorAll(".toggle button").forEach(btn => btn.onclick = () => {
+    document.querySelectorAll(".toggle button").forEach(x => x.setAttribute("aria-pressed", x === btn));
+    drawLines(btn.dataset.k);
+  });
+  drawLines(document.querySelector('.toggle button[aria-pressed="true"]').dataset.k);
+
+  // Causes dumbbell
+  $("lg-early").textContent = hist.early_window; $("lg-recent").textContent = hist.recent_window;
+  const E = hist.network_causes_early_m_per_year, R = hist.network_causes_recent_m_per_year;
+  const causes = Object.keys(R).sort((a, b) => Math.max(R[b], E[b] || 0) - Math.max(R[a], E[a] || 0));
+  const cb = $("causes"); cb.replaceChildren();
+  const CW = widthOf(cb), cl = CW < 500 ? 150 : 190, cr = 24, rowH = 28, CH = causes.length * rowH + 28;
+  const cs = el("svg", { viewBox: `0 0 ${CW} ${CH}`, role: "img", "aria-label": "Lost hours by cause, early vs recent" }, cb);
+  const cmax = Math.ceil(Math.max(...Object.values(E), ...Object.values(R)));
+  const cx = val => cl + (CW - cl - cr) * val / cmax;
+  for (const tk of niceTicks(cmax, 6)) { el("line", { x1: cx(tk), x2: cx(tk), y1: 0, y2: CH - 22, stroke: "var(--grid)" }, cs); txt(cs, cx(tk), CH - 6, tk + "m", { "text-anchor": "middle" }); }
+  causes.forEach((c, i) => {
+    const y = i * rowH + 14, a = E[c] || 0, bv = R[c];
+    const g = el("g", {}, cs);
+    el("rect", { x: 0, y: y - 13, width: CW, height: rowH, fill: "transparent" }, g);
+    txt(g, cl - 10, y + 4, c, { "text-anchor": "end" });
+    el("line", { x1: cx(a), x2: cx(bv), y1: y, y2: y, stroke: "var(--axis)", "stroke-width": 2 }, g);
+    el("circle", { cx: cx(a), cy: y, r: 5, fill: "var(--s2)", stroke: "var(--surface)", "stroke-width": 2 }, g);
+    el("circle", { cx: cx(bv), cy: y, r: 5, fill: "var(--s1)", stroke: "var(--surface)", "stroke-width": 2 }, g);
+    const ch = a ? Math.round(100 * (bv / a - 1)) : null;
+    bindTip(g, c, [[fmt(a, 2) + "m", hist.early_window], [fmt(bv, 2) + "m", hist.recent_window], [ch == null ? "–" : (ch > 0 ? "+" : "") + ch + "%", "change"]]);
+  });
+  tableView(cb, ["Cause", hist.early_window + " (m/yr)", hist.recent_window + " (m/yr)", "Change"],
+    causes.map(c => [c, fmt(E[c] || 0, 2), fmt(R[c], 2), E[c] ? (R[c] > E[c] ? "+" : "") + Math.round(100 * (R[c] / E[c] - 1)) + "%" : "–"]), [1, 2, 3]);
+
+  // Worst periods
+  const wb = $("worst"); wb.replaceChildren();
+  const t2 = h("table"), hr2 = h("tr");
+  ["Year", "Period", "Lost hours (m)", "× a typical period", "Main cause"].forEach((s, i) => { const th = h("th", s); if (i == 2 || i == 3) th.className = "n"; hr2.appendChild(th); });
+  t2.appendChild(hr2);
+  for (const p of hist.worst_periods) {
+    const tr = h("tr");
+    [p.fin_year, "P" + p.period, fmt(p.lch_m, 2), fmt(p.x_median, 1), `${p.main_cause} (${fmt(p.main_cause_share_pct, 0)}%)`].forEach((s, i) => { const td = h("td", s); if (i == 2 || i == 3) td.className = "n"; tr.appendChild(td); });
+    t2.appendChild(tr);
+  }
+  const w2 = h("div", null, "scroll"); w2.appendChild(t2); wb.appendChild(w2);
+
+  // 2019/20 postscript
+  const post = $("post"); post.replaceChildren();
+  post.appendChild(h("h3", "What happened next: 2019/20"));
+  post.appendChild(h("p", `TfL's network-only figures for 2019/20 (periods 1 to 12, before Covid) show ${fmt(ps.lch_m_2019_20_p1_12)}m lost customer hours ` +
+    `against ${fmt(ps.lch_m_2018_19_p1_12)}m for the same periods of 2018/19 (${ps.lch_change_pct > 0 ? "+" : ""}${fmt(ps.lch_change_pct, 0)}%). ` +
+    `TfL changed its method in 2019, so that jump is not fully like for like. A measure the method change does not touch tells the same story: ` +
+    `the share of scheduled train-kilometres actually run fell from ${fmt(ps.pct_scheduled_run_2018_19)}% to ${fmt(ps.pct_scheduled_run_2019_20)}%.`));
+  post.appendChild(h("p", "TfL stopped publishing lost customer hours after that, which is why the live tracker above exists.", "muted"));
+}
+
+let DATA = null;
+function renderAll() {
+  const [live, hist] = DATA;
+  if (live) { renderNow(live); renderLive(live); } else { $("now-time").textContent = "Live data not available yet."; }
+  renderHistory(hist);
+}
+let lastW = innerWidth;
+addEventListener("resize", () => { if (DATA && Math.abs(innerWidth - lastW) > 40) { lastW = innerWidth; renderAll(); } });
+
+Promise.all([
+  fetch("data/live.json", { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null),
+  fetch("data/history.json").then(r => r.json()),
+]).then((d) => { DATA = d; renderAll(); });
+</script>
+</body>
+</html>
