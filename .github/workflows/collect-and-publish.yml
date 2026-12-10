@@ -1,0 +1,106 @@
+# Every 15 minutes: snapshot tube status from the TfL API, store it on the
+# `data` branch, recompute the reliability metrics and redeploy the dashboard.
+# Keeping the snapshots on their own branch stops ~100 automated commits a day
+# from cluttering the main branch history.
+name: Collect tube status and publish dashboard
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # GitHub may run this a few minutes late at busy times
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: collect-and-publish
+  cancel-in-progress: false
+
+jobs:
+  test:
+    # On a code change, run the tests and re-check the historical figures before publishing.
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest -q tests
+      - name: Re-check the historical figures against the raw TfL workbooks
+        run: |
+          python scripts/extract_history.py --download --out /tmp/history
+          python scripts/analyse_history.py --almanac /tmp/history/almanac_long.csv \
+            --network /tmp/history/network_by_period.csv --out /tmp/history.json
+          cmp <(python -c "import json;print(json.dumps(json.load(open('/tmp/history.json')),sort_keys=True))") \
+              <(python -c "import json;print(json.dumps(json.load(open('docs/data/history.json')),sort_keys=True))")
+          python scripts/verify_history.py --almanac-csv /tmp/history/almanac_long.csv \
+            --network-csv /tmp/history/network_by_period.csv --out /tmp/verification.md
+
+  collect:
+    needs: test
+    if: always() && (needs.test.result == 'success' || needs.test.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Get the stored snapshots (data branch)
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null; then
+            git fetch --depth=1 origin data
+            git worktree add databranch origin/data
+          else
+            git worktree add --detach databranch
+            (cd databranch && git checkout --orphan data && git rm -rfq . && mkdir -p status)
+          fi
+
+      - name: Take a snapshot
+        if: github.event_name != 'push'
+        env:
+          TFL_APP_KEY: ${{ secrets.TFL_APP_KEY }}
+        run: python scripts/collect_status.py --out databranch/status --save-raw databranch/latest.json
+
+      - name: Save snapshot to the data branch
+        if: github.event_name != 'push'
+        working-directory: databranch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -qm "Tube status snapshot $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q origin HEAD:data
+
+      - name: Recompute metrics
+        run: |
+          if ls databranch/status/*.csv >/dev/null 2>&1; then
+            python scripts/analyse_status.py --status-dir databranch/status --out docs/data/live.json \
+              --incidents-csv docs/data/incidents.csv
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
