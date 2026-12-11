@@ -55,3 +55,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-11T06:34:46Z,piccadilly,Piccadilly,10,Good Service,,True,,,
 2026-12-11T06:34:46Z,victoria,Victoria,10,Good Service,,True,,,
 2026-12-11T06:34:46Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
+2026-12-11T23:56:13Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2026-12-11T23:56:13Z,central,Central,9,Minor Delays,RealTime,True,2026-12-11T13:33:45Z,2026-12-12T01:29:00Z,Central Line: Minor delays due to train cancellations.
+2026-12-11T23:56:13Z,circle,Circle,10,Good Service,,True,,,
+2026-12-11T23:56:13Z,district,District,9,Minor Delays,RealTime,True,2026-12-11T23:49:16Z,2026-12-12T01:29:00Z,District Line: Minor delays between Earl's Court and Wimbledon due to train cancellations. GOOD SERVICE on the rest of the line.
+2026-12-11T23:56:13Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-11T23:56:13Z,jubilee,Jubilee,9,Minor Delays,RealTime,True,2026-12-11T23:44:53Z,2026-12-12T01:29:00Z,Jubilee Line: Minor delays due to train cancellations.
+2026-12-11T23:56:13Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-11T23:56:13Z,northern,Northern,10,Good Service,,True,,,
+2026-12-11T23:56:13Z,piccadilly,Piccadilly,10,Good Service,,True,,,
+2026-12-11T23:56:13Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-11T23:56:13Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
