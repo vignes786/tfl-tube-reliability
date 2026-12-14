@@ -102,3 +102,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-13T20:10:51Z,piccadilly,Piccadilly,3,Part Suspended,RealTime,True,2026-12-13T11:54:30Z,2026-12-13T23:09:12Z,Piccadilly Line: No service between Rayners Lane and Uxbridge due to shortage of available trains caused by significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line.
 2026-12-13T20:10:51Z,victoria,Victoria,10,Good Service,,True,,,
 2026-12-13T20:10:51Z,waterloo-city,Waterloo & City,4,Planned Closure,Information,False,2026-12-13T04:15:00Z,2026-12-13T23:59:00Z,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+2026-12-14T08:58:57Z,bakerloo,Bakerloo,9,Minor Delays,RealTime,True,2026-12-14T06:14:46Z,2026-12-15T01:29:00Z,Bakerloo Line: Minor delays due to train cancellations.
+2026-12-14T08:58:57Z,central,Central,9,Minor Delays,RealTime,True,2026-12-14T06:42:54Z,2026-12-15T01:29:00Z,Central Line: Minor delays due to train cancellations.
+2026-12-14T08:58:57Z,circle,Circle,10,Good Service,,True,,,
+2026-12-14T08:58:57Z,district,District,10,Good Service,,True,,,
+2026-12-14T08:58:57Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-14T08:58:57Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-14T08:58:57Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-14T08:58:57Z,northern,Northern,10,Good Service,,True,,,
+2026-12-14T08:58:57Z,piccadilly,Piccadilly,9,Minor Delays,RealTime,True,2026-12-14T08:40:32Z,2026-12-15T01:29:00Z,Piccadilly Line: Minor delays Acton Town and Heathrow terminals / Uxbridge due to an earlier faulty train at Green Park. GOOD SERVICE on the rest of the line.
+2026-12-14T08:58:57Z,victoria,Victoria,9,Minor Delays,RealTime,True,2026-12-14T07:20:04Z,2026-12-15T01:29:00Z,Victoria Line: Minor delays due to train cancellations.
+2026-12-14T08:58:57Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
