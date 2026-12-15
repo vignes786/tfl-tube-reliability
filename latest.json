@@ -5,33 +5,16 @@
   "name": "Bakerloo",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-02T11:19:57.767Z",
-  "modified": "2026-12-02T11:19:57.767Z",
+  "created": "2026-12-08T09:45:24.137Z",
+  "modified": "2026-12-08T09:45:24.137Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "bakerloo",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-14T06:14:46Z",
-      "toDate": "2026-12-15T01:29:00Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Bakerloo Line: Minor delays due to train cancellations. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -52,33 +35,16 @@
   "name": "Central",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-02T11:19:57.75Z",
-  "modified": "2026-12-02T11:19:57.75Z",
+  "created": "2026-12-08T09:45:24.137Z",
+  "modified": "2026-12-08T09:45:24.137Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "central",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "Central Line: Minor delays due to train cancellations.  ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-14T06:42:54Z",
-      "toDate": "2026-12-15T01:29:00Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Central Line: Minor delays due to train cancellations.  ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -104,8 +70,8 @@
   "name": "Circle",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-02T11:19:57.767Z",
-  "modified": "2026-12-02T11:19:57.767Z",
+  "created": "2026-12-08T09:45:24.153Z",
+  "modified": "2026-12-08T09:45:24.153Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -134,8 +100,8 @@
   "name": "District",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-02T11:19:57.767Z",
-  "modified": "2026-12-02T11:19:57.767Z",
+  "created": "2026-12-08T09:45:24.153Z",
+  "modified": "2026-12-08T09:45:24.153Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -164,8 +130,8 @@
   "name": "Hammersmith & City",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-02T11:19:57.767Z",
-  "modified": "2026-12-02T11:19:57.767Z",
+  "created": "2026-12-08T09:45:24.153Z",
+  "modified": "2026-12-08T09:45:24.153Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -194,8 +160,8 @@
   "name": "Jubilee",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-02T11:19:57.75Z",
-  "modified": "2026-12-02T11:19:57.75Z",
+  "created": "2026-12-08T09:45:24.137Z",
+  "modified": "2026-12-08T09:45:24.137Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -229,8 +195,8 @@
   "name": "Metropolitan",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-02T11:19:57.75Z",
-  "modified": "2026-12-02T11:19:57.75Z",
+  "created": "2026-12-08T09:45:24.153Z",
+  "modified": "2026-12-08T09:45:24.153Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -259,8 +225,8 @@
   "name": "Northern",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-02T11:19:57.767Z",
-  "modified": "2026-12-02T11:19:57.767Z",
+  "created": "2026-12-08T09:45:24.137Z",
+  "modified": "2026-12-08T09:45:24.137Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -294,22 +260,22 @@
   "name": "Piccadilly",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-02T11:19:57.767Z",
-  "modified": "2026-12-02T11:19:57.767Z",
+  "created": "2026-12-08T09:45:24.137Z",
+  "modified": "2026-12-08T09:45:24.137Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "piccadilly",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "Piccadilly Line: Minor delays Acton Town and Heathrow terminals / Uxbridge due to an earlier faulty train at Green Park. GOOD SERVICE on the rest of the line. ",
+    "statusSeverity": 3,
+    "statusSeverityDescription": "Part Suspended",
+    "reason": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-14T08:40:32Z",
-      "toDate": "2026-12-15T01:29:00Z",
+      "fromDate": "2026-12-15T04:24:38Z",
+      "toDate": "2026-12-15T09:13:24Z",
       "isNow": true
      }
     ],
@@ -317,7 +283,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Piccadilly Line: Minor delays Acton Town and Heathrow terminals / Uxbridge due to an earlier faulty train at Green Park. GOOD SERVICE on the rest of the line. ",
+     "description": "Piccadilly Line: No service between Rayners Lane and Uxbridge to prevent damage to train wheels caused by expected significant leaf fall. Please use the Metropolitan line to complete your journey. GOOD SERVICE on the rest of the line. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -346,33 +312,16 @@
   "name": "Victoria",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-02T11:19:57.75Z",
-  "modified": "2026-12-02T11:19:57.75Z",
+  "created": "2026-12-08T09:45:24.137Z",
+  "modified": "2026-12-08T09:45:24.137Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "victoria",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "Victoria Line:  Minor delays due to train cancellations.\r\n  ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-14T07:20:04Z",
-      "toDate": "2026-12-15T01:29:00Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Victoria Line:  Minor delays due to train cancellations.\r\n  ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -398,8 +347,8 @@
   "name": "Waterloo & City",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-02T11:19:57.767Z",
-  "modified": "2026-12-02T11:19:57.767Z",
+  "created": "2026-12-08T09:45:24.153Z",
+  "modified": "2026-12-08T09:45:24.153Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
