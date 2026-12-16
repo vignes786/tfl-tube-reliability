@@ -135,3 +135,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-16T02:22:29Z,piccadilly,Piccadilly,20,Service Closed,RealTime,True,2026-12-16T01:17:59Z,2026-12-16T05:20:27Z,Piccadilly Line: Service will resume later this morning.
 2026-12-16T02:22:29Z,victoria,Victoria,20,Service Closed,RealTime,True,2026-12-16T01:18:16Z,2026-12-16T05:20:27Z,Victoria Line: Service will resume later this morning.
 2026-12-16T02:22:29Z,waterloo-city,Waterloo & City,20,Service Closed,RealTime,True,2026-12-16T00:29:18Z,2026-12-16T05:20:27Z,Waterloo and City Line: Service will resume at 06:00.
+2026-12-16T13:38:15Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2026-12-16T13:38:15Z,central,Central,10,Good Service,,True,,,
+2026-12-16T13:38:15Z,circle,Circle,10,Good Service,,True,,,
+2026-12-16T13:38:15Z,district,District,10,Good Service,,True,,,
+2026-12-16T13:38:15Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-16T13:38:15Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-16T13:38:15Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-16T13:38:15Z,northern,Northern,10,Good Service,,True,,,
+2026-12-16T13:38:15Z,piccadilly,Piccadilly,10,Good Service,,True,,,
+2026-12-16T13:38:15Z,victoria,Victoria,9,Minor Delays,RealTime,True,2026-12-16T06:39:12Z,2026-12-17T01:29:00Z,Victoria Line: Minor delays due to an earlier points failure at Brixton.
+2026-12-16T13:38:15Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
