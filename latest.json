@@ -5,16 +5,33 @@
   "name": "Bakerloo",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-08T09:45:24.137Z",
-  "modified": "2026-12-08T09:45:24.137Z",
+  "created": "2026-12-14T17:29:53.38Z",
+  "modified": "2026-12-14T17:29:53.38Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "bakerloo",
+    "statusSeverity": 9,
+    "statusSeverityDescription": "Minor Delays",
+    "reason": "Bakerloo Line: Minor delays due to train cancellations.  ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-16T19:54:47Z",
+      "toDate": "2026-12-17T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Bakerloo Line: Minor delays due to train cancellations.  ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -35,16 +52,33 @@
   "name": "Central",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-08T09:45:24.137Z",
-  "modified": "2026-12-08T09:45:24.137Z",
+  "created": "2026-12-14T17:29:53.363Z",
+  "modified": "2026-12-14T17:29:53.363Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "central",
+    "statusSeverity": 9,
+    "statusSeverityDescription": "Minor Delays",
+    "reason": "Central Line: Minor delays due to train cancellations.  ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-16T19:55:41Z",
+      "toDate": "2026-12-17T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Central Line: Minor delays due to train cancellations.  ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -70,8 +104,8 @@
   "name": "Circle",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-08T09:45:24.153Z",
-  "modified": "2026-12-08T09:45:24.153Z",
+  "created": "2026-12-14T17:29:53.38Z",
+  "modified": "2026-12-14T17:29:53.38Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -100,8 +134,8 @@
   "name": "District",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-08T09:45:24.153Z",
-  "modified": "2026-12-08T09:45:24.153Z",
+  "created": "2026-12-14T17:29:53.38Z",
+  "modified": "2026-12-14T17:29:53.38Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -130,8 +164,8 @@
   "name": "Hammersmith & City",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-08T09:45:24.153Z",
-  "modified": "2026-12-08T09:45:24.153Z",
+  "created": "2026-12-14T17:29:53.38Z",
+  "modified": "2026-12-14T17:29:53.38Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -160,8 +194,8 @@
   "name": "Jubilee",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-08T09:45:24.137Z",
-  "modified": "2026-12-08T09:45:24.137Z",
+  "created": "2026-12-14T17:29:53.363Z",
+  "modified": "2026-12-14T17:29:53.363Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -195,8 +229,8 @@
   "name": "Metropolitan",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-08T09:45:24.153Z",
-  "modified": "2026-12-08T09:45:24.153Z",
+  "created": "2026-12-14T17:29:53.363Z",
+  "modified": "2026-12-14T17:29:53.363Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -225,8 +259,8 @@
   "name": "Northern",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-08T09:45:24.137Z",
-  "modified": "2026-12-08T09:45:24.137Z",
+  "created": "2026-12-14T17:29:53.363Z",
+  "modified": "2026-12-14T17:29:53.363Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -260,8 +294,8 @@
   "name": "Piccadilly",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-08T09:45:24.137Z",
-  "modified": "2026-12-08T09:45:24.137Z",
+  "created": "2026-12-14T17:29:53.363Z",
+  "modified": "2026-12-14T17:29:53.363Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
@@ -295,33 +329,16 @@
   "name": "Victoria",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-08T09:45:24.137Z",
-  "modified": "2026-12-08T09:45:24.137Z",
+  "created": "2026-12-14T17:29:53.363Z",
+  "modified": "2026-12-14T17:29:53.363Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "victoria",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "Victoria Line: Minor delays due to an earlier points failure at Brixton. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-16T06:39:12Z",
-      "toDate": "2026-12-17T01:29:00Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Victoria Line: Minor delays due to an earlier points failure at Brixton. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -347,8 +364,8 @@
   "name": "Waterloo & City",
   "modeName": "tube",
   "disruptions": [],
-  "created": "2026-12-08T09:45:24.153Z",
-  "modified": "2026-12-08T09:45:24.153Z",
+  "created": "2026-12-14T17:29:53.38Z",
+  "modified": "2026-12-14T17:29:53.38Z",
   "lineStatuses": [
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",

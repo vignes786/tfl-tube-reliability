@@ -146,3 +146,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-16T13:38:15Z,piccadilly,Piccadilly,10,Good Service,,True,,,
 2026-12-16T13:38:15Z,victoria,Victoria,9,Minor Delays,RealTime,True,2026-12-16T06:39:12Z,2026-12-17T01:29:00Z,Victoria Line: Minor delays due to an earlier points failure at Brixton.
 2026-12-16T13:38:15Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
+2026-12-16T21:55:50Z,bakerloo,Bakerloo,9,Minor Delays,RealTime,True,2026-12-16T19:54:47Z,2026-12-17T01:29:00Z,Bakerloo Line: Minor delays due to train cancellations.
+2026-12-16T21:55:50Z,central,Central,9,Minor Delays,RealTime,True,2026-12-16T19:55:41Z,2026-12-17T01:29:00Z,Central Line: Minor delays due to train cancellations.
+2026-12-16T21:55:50Z,circle,Circle,10,Good Service,,True,,,
+2026-12-16T21:55:50Z,district,District,10,Good Service,,True,,,
+2026-12-16T21:55:50Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-16T21:55:50Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-16T21:55:50Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-16T21:55:50Z,northern,Northern,10,Good Service,,True,,,
+2026-12-16T21:55:50Z,piccadilly,Piccadilly,10,Good Service,,True,,,
+2026-12-16T21:55:50Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-16T21:55:50Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
