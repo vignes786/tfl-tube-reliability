@@ -179,3 +179,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-17T08:11:40Z,piccadilly,Piccadilly,10,Good Service,,True,,,
 2026-12-17T08:11:40Z,victoria,Victoria,10,Good Service,,True,,,
 2026-12-17T08:11:40Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
+2026-12-17T15:03:34Z,bakerloo,Bakerloo,6,Severe Delays,RealTime,True,2026-12-17T14:45:25Z,2026-12-18T01:29:00Z,"Bakerloo Line: Severe delays due to an earlier signal failure at Kensal Green and due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services."
+2026-12-17T15:03:34Z,central,Central,9,Minor Delays,RealTime,True,2026-12-17T07:26:58Z,2026-12-18T01:29:00Z,Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.
+2026-12-17T15:03:34Z,circle,Circle,10,Good Service,,True,,,
+2026-12-17T15:03:34Z,district,District,10,Good Service,,True,,,
+2026-12-17T15:03:34Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-17T15:03:34Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-17T15:03:34Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-17T15:03:34Z,northern,Northern,9,Minor Delays,RealTime,True,2026-12-17T09:49:29Z,2026-12-18T01:29:00Z,Northern Line: Minor delays between Camden Town and Battersea Power Station via Charing Cross due to a points failure at Kennington. GOOD SERVICE on the rest of the line.
+2026-12-17T15:03:34Z,piccadilly,Piccadilly,10,Good Service,,True,,,
+2026-12-17T15:03:34Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-17T15:03:34Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
