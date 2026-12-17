@@ -14,12 +14,12 @@
     "lineId": "bakerloo",
     "statusSeverity": 6,
     "statusSeverityDescription": "Severe Delays",
-    "reason": "Bakerloo Line: Severe delays due to an earlier signal failure at Kensal Green and due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services.  ",
+    "reason": "Bakerloo Line: Severe delays due to due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services.  ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-17T14:45:25Z",
+      "fromDate": "2026-12-17T16:58:00Z",
       "toDate": "2026-12-18T01:29:00Z",
       "isNow": true
      }
@@ -28,7 +28,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Bakerloo Line: Severe delays due to an earlier signal failure at Kensal Green and due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services.  ",
+     "description": "Bakerloo Line: Severe delays due to due to train cancellations. Tickets will be accepted on London Buses, Lioness line and London Northwestern Railway services.  ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -61,12 +61,12 @@
     "lineId": "central",
     "statusSeverity": 9,
     "statusSeverityDescription": "Minor Delays",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
+    "reason": "Central Line: Minor delays due to train cancellations. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-17T07:26:58Z",
+      "fromDate": "2026-12-17T16:49:13Z",
       "toDate": "2026-12-18T01:29:00Z",
       "isNow": true
      }
@@ -75,7 +75,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
+     "description": "Central Line: Minor delays due to train cancellations. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -140,10 +140,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "district",
+    "statusSeverity": 9,
+    "statusSeverityDescription": "Minor Delays",
+    "reason": "District Line: Minor delays between Earl's Court and Stamford Brook eastbound only due to an earlier faulty train at Stamford Brook. GOOD SERVICE on the rest of the line. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-17T19:27:40Z",
+      "toDate": "2026-12-18T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "District Line: Minor delays between Earl's Court and Stamford Brook eastbound only due to an earlier faulty train at Stamford Brook. GOOD SERVICE on the rest of the line. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
