@@ -223,3 +223,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-18T02:14:31Z,piccadilly,Piccadilly,20,Service Closed,RealTime,True,2026-12-18T01:15:53Z,2026-12-18T05:13:28Z,Piccadilly Line: Service will resume later this morning.
 2026-12-18T02:14:31Z,victoria,Victoria,20,Service Closed,RealTime,True,2026-12-18T01:16:13Z,2026-12-18T05:13:28Z,Victoria Line: Service will resume later this morning.
 2026-12-18T02:14:31Z,waterloo-city,Waterloo & City,20,Service Closed,RealTime,True,2026-12-18T00:29:20Z,2026-12-18T05:13:28Z,Waterloo and City Line: Service will resume at 06:00.
+2026-12-18T08:19:01Z,bakerloo,Bakerloo,9,Minor Delays,RealTime,True,2026-12-18T07:25:37Z,2026-12-19T01:29:00Z,Bakerloo Line: Minor delays due to train cancellations.
+2026-12-18T08:19:01Z,central,Central,9,Minor Delays,RealTime,True,2026-12-18T07:33:22Z,2026-12-19T01:29:00Z,Central Line: Minor delays due to train cancellations.
+2026-12-18T08:19:01Z,circle,Circle,10,Good Service,,True,,,
+2026-12-18T08:19:01Z,district,District,10,Good Service,,True,,,
+2026-12-18T08:19:01Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-18T08:19:01Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-18T08:19:01Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-18T08:19:01Z,northern,Northern,10,Good Service,,True,,,
+2026-12-18T08:19:01Z,piccadilly,Piccadilly,10,Good Service,,True,,,
+2026-12-18T08:19:01Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-18T08:19:01Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
