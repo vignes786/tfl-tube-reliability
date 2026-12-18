@@ -12,14 +12,14 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "bakerloo",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations. ",
+    "statusSeverity": 6,
+    "statusSeverityDescription": "Severe Delays",
+    "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway and Thameslink.  ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-18T07:25:37Z",
+      "fromDate": "2026-12-18T13:15:43Z",
       "toDate": "2026-12-19T01:29:00Z",
       "isNow": true
      }
@@ -28,7 +28,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Bakerloo Line: Minor delays due to train cancellations. ",
+     "description": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line, London Northwestern Railway and Thameslink.  ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -300,10 +300,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "piccadilly",
+    "statusSeverity": 9,
+    "statusSeverityDescription": "Minor Delays",
+    "reason": "Piccadilly Line: Minor delays between Hammersmith and Cockfosters eastbound only due to an earlier track inspection at King's Cross St Pancras. GOOD SERVICE on the rest of the line.  ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-18T14:37:34Z",
+      "toDate": "2026-12-19T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Piccadilly Line: Minor delays between Hammersmith and Cockfosters eastbound only due to an earlier track inspection at King's Cross St Pancras. GOOD SERVICE on the rest of the line.  ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
