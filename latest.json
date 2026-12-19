@@ -11,10 +11,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "bakerloo",
+    "statusSeverity": 6,
+    "statusSeverityDescription": "Severe Delays",
+    "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-19T13:21:11Z",
+      "toDate": "2026-12-20T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -44,12 +61,12 @@
     "lineId": "central",
     "statusSeverity": 9,
     "statusSeverityDescription": "Minor Delays",
-    "reason": "Central Line: Minor delays between White City and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line. ",
+    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-19T06:57:36Z",
+      "fromDate": "2026-12-19T08:28:46Z",
       "toDate": "2026-12-20T01:29:00Z",
       "isNow": true
      }
@@ -58,7 +75,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Central Line: Minor delays between White City and Ealing Broadway due to train cancellations. GOOD SERVICE on the rest of the line. ",
+     "description": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -93,10 +110,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "circle",
+    "statusSeverity": 9,
+    "statusSeverityDescription": "Minor Delays",
+    "reason": "Circle Line: Minor delays due to train cancellations. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-19T13:39:45Z",
+      "toDate": "2026-12-20T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Circle Line: Minor delays due to train cancellations. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -131,7 +165,7 @@
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-19T07:20:23Z",
+      "fromDate": "2026-12-19T10:20:23Z",
       "toDate": "2026-12-20T01:29:00Z",
       "isNow": true
      }
@@ -300,27 +334,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "piccadilly",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "Piccadilly Line: Minor delays between Acton Town and Rayners Lane due to the unavailability of depot staff. GOOD SERVICE on the rest of the line. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-19T07:36:07Z",
-      "toDate": "2026-12-20T01:29:00Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Piccadilly Line: Minor delays between Acton Town and Rayners Lane due to the unavailability of depot staff. GOOD SERVICE on the rest of the line. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
