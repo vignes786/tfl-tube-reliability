@@ -14,12 +14,12 @@
     "lineId": "bakerloo",
     "statusSeverity": 6,
     "statusSeverityDescription": "Severe Delays",
-    "reason": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route. ",
+    "reason": "Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-19T13:21:11Z",
+      "fromDate": "2026-12-19T14:35:53Z",
       "toDate": "2026-12-20T01:29:00Z",
       "isNow": true
      }
@@ -28,7 +28,32 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Bakerloo Line: Severe delays due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route. ",
+     "description": "Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+    "id": 0,
+    "lineId": "bakerloo",
+    "statusSeverity": 9,
+    "statusSeverityDescription": "Minor Delays",
+    "reason": "Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route. ",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-19T14:35:53Z",
+      "toDate": "2026-12-20T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Bakerloo Line: Severe delays between Queen's Park and Harrow & Wealdstone and MINOR DELAYS on the rest of the line due to train cancellations. Tickets are being accepted on London Buses, Lioness line and London Northwestern services via reasonable route. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -61,12 +86,12 @@
     "lineId": "central",
     "statusSeverity": 9,
     "statusSeverityDescription": "Minor Delays",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
+    "reason": "Central Line: Severe delays between Leytonstone and Hainault via Newbury Park while we fix a points failure at Newbury Park. Tickets being accepted by London Buses. MINOR DELAYS on the rest of the line.  ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-19T08:28:46Z",
+      "fromDate": "2026-12-19T17:12:47Z",
       "toDate": "2026-12-20T01:29:00Z",
       "isNow": true
      }
@@ -75,7 +100,32 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
+     "description": "Central Line: Severe delays between Leytonstone and Hainault via Newbury Park while we fix a points failure at Newbury Park. Tickets being accepted by London Buses. MINOR DELAYS on the rest of the line.  ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+    "id": 0,
+    "lineId": "central",
+    "statusSeverity": 6,
+    "statusSeverityDescription": "Severe Delays",
+    "reason": "Central Line: Severe delays between Leytonstone and Hainault via Newbury Park while we fix a points failure at Newbury Park. Tickets being accepted by London Buses. MINOR DELAYS on the rest of the line.  ",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-19T17:12:47Z",
+      "toDate": "2026-12-20T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Central Line: Severe delays between Leytonstone and Hainault via Newbury Park while we fix a points failure at Newbury Park. Tickets being accepted by London Buses. MINOR DELAYS on the rest of the line.  ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -110,27 +160,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "circle",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "Circle Line: Minor delays due to train cancellations. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-19T13:39:45Z",
-      "toDate": "2026-12-20T01:29:00Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Circle Line: Minor delays due to train cancellations. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -160,12 +193,12 @@
     "lineId": "district",
     "statusSeverity": 6,
     "statusSeverityDescription": "Severe Delays",
-    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  GOOD SERVICE on the rest of the line.  ",
+    "reason": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line.  ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-19T10:20:23Z",
+      "fromDate": "2026-12-19T17:06:41Z",
       "toDate": "2026-12-20T01:29:00Z",
       "isNow": true
      }
@@ -174,7 +207,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets are being accepted by London Buses.  GOOD SERVICE on the rest of the line.  ",
+     "description": "District Line: Severe delays between Earl's Court and Kensington (Olympia) due to train cancellations. Tickets being accepted by London Buses. GOOD SERVICE on the rest of the line.  ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -369,10 +402,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "victoria",
+    "statusSeverity": 6,
+    "statusSeverityDescription": "Severe Delays",
+    "reason": "Victoria Line: Severe delays on the entire line due to an earlier police investigation.  Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-19T15:47:34Z",
+      "toDate": "2026-12-20T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Victoria Line: Severe delays on the entire line due to an earlier police investigation.  Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
