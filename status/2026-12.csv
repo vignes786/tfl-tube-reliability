@@ -267,3 +267,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-18T23:06:44Z,piccadilly,Piccadilly,10,Good Service,,True,,,
 2026-12-18T23:06:44Z,victoria,Victoria,10,Good Service,,True,,,
 2026-12-18T23:06:44Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
+2026-12-19T02:04:44Z,bakerloo,Bakerloo,20,Service Closed,RealTime,True,2026-12-19T01:15:32Z,2026-12-19T05:03:08Z,Bakerloo Line: Service will resume later this morning.
+2026-12-19T02:04:44Z,central,Central,9,Minor Delays,RealTime,True,2026-12-19T01:58:19Z,2026-12-20T01:29:00Z,Central Line: Minor delays between White City and Ealing Broadway while we deal with a trespasser on the track in the East Acton area. GOOD SERVICE on the rest of the line.
+2026-12-19T02:04:44Z,circle,Circle,20,Service Closed,RealTime,True,2026-12-19T01:15:48Z,2026-12-19T05:03:08Z,Circle Line: Service will resume later this morning.
+2026-12-19T02:04:44Z,district,District,20,Service Closed,RealTime,True,2026-12-19T01:15:57Z,2026-12-19T05:03:08Z,District Line: Service will resume later this morning.
+2026-12-19T02:04:44Z,hammersmith-city,Hammersmith & City,20,Service Closed,RealTime,True,2026-12-19T01:16:15Z,2026-12-19T05:03:08Z,Hammersmith and City Line: Service will resume later this morning.
+2026-12-19T02:04:44Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-19T02:04:44Z,metropolitan,Metropolitan,20,Service Closed,RealTime,True,2026-12-19T01:16:25Z,2026-12-19T05:03:08Z,Metropolitan Line: Service will resume later this morning.
+2026-12-19T02:04:44Z,northern,Northern,10,Good Service,,True,,,
+2026-12-19T02:04:44Z,piccadilly,Piccadilly,10,Good Service,,True,,,
+2026-12-19T02:04:44Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-19T02:04:44Z,waterloo-city,Waterloo & City,20,Service Closed,RealTime,True,2026-12-19T00:32:01Z,2026-12-19T05:03:08Z,Waterloo and City Line: Service will resume at 06:00 on Monday.
