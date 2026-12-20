@@ -362,3 +362,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-20T08:31:15Z,piccadilly,Piccadilly,10,Good Service,,True,,,
 2026-12-20T08:31:15Z,victoria,Victoria,10,Good Service,,True,,,
 2026-12-20T08:31:15Z,waterloo-city,Waterloo & City,4,Planned Closure,Information,False,2026-12-20T04:15:00Z,2026-12-20T23:59:00Z,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+2026-12-20T14:50:23Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2026-12-20T14:50:23Z,central,Central,10,Good Service,,True,,,
+2026-12-20T14:50:23Z,circle,Circle,10,Good Service,,True,,,
+2026-12-20T14:50:23Z,district,District,9,Minor Delays,RealTime,True,2026-12-20T10:25:22Z,2026-12-21T01:29:00Z,District Line: Minor delays between Earl's Court and Kensington (Olympia) due to a train being damaged by vandalism. GOOD SERVICE on the rest of the line.
+2026-12-20T14:50:23Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-20T14:50:23Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-20T14:50:23Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-20T14:50:23Z,northern,Northern,10,Good Service,,True,,,
+2026-12-20T14:50:23Z,piccadilly,Piccadilly,10,Good Service,,True,,,
+2026-12-20T14:50:23Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-20T14:50:23Z,waterloo-city,Waterloo & City,4,Planned Closure,Information,False,2026-12-20T04:15:00Z,2026-12-20T23:59:00Z,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
