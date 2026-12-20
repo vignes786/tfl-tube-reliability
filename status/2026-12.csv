@@ -340,3 +340,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-19T23:40:29Z,piccadilly,Piccadilly,9,Minor Delays,RealTime,True,2026-12-19T22:50:12Z,2026-12-20T01:29:00Z,Piccadilly Line: Severe delays between Acton Town and Uxbridge and MINOR DELAYS on the rest of the line due to unavailability of depot staff. Tickets are being accepted on London Buses.
 2026-12-19T23:40:29Z,victoria,Victoria,6,Severe Delays,RealTime,True,2026-12-19T18:11:20Z,2026-12-20T01:29:00Z,"Victoria Line: Severe delays due to an earlier police investigation. Tickets are being accepted by London Buses, Weaver line, Suffragette line, Great Northern, Greater Anglia, South western and South eastern service via any reasonable route."
 2026-12-19T23:40:29Z,waterloo-city,Waterloo & City,4,Planned Closure,Information,False,2026-12-19T04:15:00Z,2026-12-19T23:59:00Z,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+2026-12-20T02:22:23Z,bakerloo,Bakerloo,20,Service Closed,RealTime,True,2026-12-20T01:16:52Z,2026-12-20T05:20:16Z,Bakerloo Line: Service will resume later this morning.
+2026-12-20T02:22:23Z,central,Central,10,Good Service,,True,,,
+2026-12-20T02:22:23Z,circle,Circle,20,Service Closed,RealTime,True,2026-12-20T01:17:00Z,2026-12-20T05:20:16Z,Circle Line: Service will resume later this morning.
+2026-12-20T02:22:23Z,district,District,20,Service Closed,RealTime,True,2026-12-20T01:17:07Z,2026-12-20T05:20:16Z,District Line: Service will resume later this morning.
+2026-12-20T02:22:23Z,hammersmith-city,Hammersmith & City,20,Service Closed,RealTime,True,2026-12-20T01:17:18Z,2026-12-20T05:20:16Z,Hammersmith and City Line: Service will resume later this morning.
+2026-12-20T02:22:23Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-20T02:22:23Z,metropolitan,Metropolitan,20,Service Closed,RealTime,True,2026-12-20T01:17:24Z,2026-12-20T05:20:16Z,Metropolitan Line: Service will resume later this morning.
+2026-12-20T02:22:23Z,northern,Northern,10,Good Service,,True,,,
+2026-12-20T02:22:23Z,piccadilly,Piccadilly,9,Minor Delays,RealTime,True,2026-12-20T01:46:42Z,2026-12-21T01:29:00Z,Piccadilly Line: Minor delays due to an earlier customer incident at Heathrow Terminal 5.
+2026-12-20T02:22:23Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-20T02:22:23Z,waterloo-city,Waterloo & City,20,Service Closed,RealTime,True,2026-12-20T01:18:21Z,2026-12-20T05:20:16Z,Waterloo and City Line: Service will resume at 06:00 on Monday.
