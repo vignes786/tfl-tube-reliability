@@ -406,3 +406,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-21T01:13:35Z,piccadilly,Piccadilly,20,Service Closed,RealTime,True,2026-12-21T00:46:24Z,2026-12-21T04:13:12Z,Piccadilly Line: Service will resume later this morning.
 2026-12-21T01:13:35Z,victoria,Victoria,20,Service Closed,RealTime,True,2026-12-21T00:46:37Z,2026-12-21T04:13:12Z,Victoria Line: Service will resume later this morning.
 2026-12-21T01:13:35Z,waterloo-city,Waterloo & City,20,Service Closed,RealTime,True,2026-12-21T00:20:03Z,2026-12-21T04:13:12Z,Waterloo and City Line: Service will resume at 06:00.
+2026-12-21T07:16:27Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2026-12-21T07:16:27Z,central,Central,10,Good Service,,True,,,
+2026-12-21T07:16:27Z,circle,Circle,10,Good Service,,True,,,
+2026-12-21T07:16:27Z,district,District,10,Good Service,,True,,,
+2026-12-21T07:16:27Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-21T07:16:27Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-21T07:16:27Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-21T07:16:27Z,northern,Northern,10,Good Service,,True,,,
+2026-12-21T07:16:27Z,piccadilly,Piccadilly,10,Good Service,,True,,,
+2026-12-21T07:16:27Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-21T07:16:27Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
