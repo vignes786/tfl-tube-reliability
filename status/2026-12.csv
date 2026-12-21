@@ -417,3 +417,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-21T07:16:27Z,piccadilly,Piccadilly,10,Good Service,,True,,,
 2026-12-21T07:16:27Z,victoria,Victoria,10,Good Service,,True,,,
 2026-12-21T07:16:27Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
+2026-12-21T17:00:47Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2026-12-21T17:00:47Z,central,Central,9,Minor Delays,RealTime,True,2026-12-21T16:13:08Z,2026-12-22T01:29:00Z,Central Line: Minor delays due to train cancellations.
+2026-12-21T17:00:47Z,circle,Circle,9,Minor Delays,RealTime,True,2026-12-21T16:50:00Z,2026-12-22T01:29:00Z,Circle Line: Minor delays due to train cancellations.
+2026-12-21T17:00:47Z,district,District,10,Good Service,,True,,,
+2026-12-21T17:00:47Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-21T17:00:47Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-21T17:00:47Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-21T17:00:47Z,northern,Northern,10,Good Service,,True,,,
+2026-12-21T17:00:47Z,piccadilly,Piccadilly,10,Good Service,,True,,,
+2026-12-21T17:00:47Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-21T17:00:47Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
