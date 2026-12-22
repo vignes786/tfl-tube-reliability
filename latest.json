@@ -42,14 +42,14 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "central",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "Central Line: Minor delays due to train cancellations.  ",
+    "statusSeverity": 6,
+    "statusSeverityDescription": "Severe Delays",
+    "reason": "Central Line: Severe delays due to an earlier trespasser on the track at Leytonstone. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-22T15:32:17Z",
+      "fromDate": "2026-12-22T19:50:58Z",
       "toDate": "2026-12-23T01:29:00Z",
       "isNow": true
      }
@@ -58,7 +58,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Central Line: Minor delays due to train cancellations.  ",
+     "description": "Central Line: Severe delays due to an earlier trespasser on the track at Leytonstone. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -218,10 +218,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "metropolitan",
+    "statusSeverity": 3,
+    "statusSeverityDescription": "Part Suspended",
+    "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with a trespasser on the track at Eastcote. GOOD SERVICE on the rest of the line. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-22T23:09:49Z",
+      "toDate": "2026-12-23T02:23:44Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with a trespasser on the track at Eastcote. GOOD SERVICE on the rest of the line. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -283,10 +300,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "piccadilly",
+    "statusSeverity": 3,
+    "statusSeverityDescription": "Part Suspended",
+    "reason": "Piccadilly Line: No service between South Harrow and Uxbridge while we deal with a trespasser on the track at Eastcote. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-22T23:07:41Z",
+      "toDate": "2026-12-23T02:23:44Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Piccadilly Line: No service between South Harrow and Uxbridge while we deal with a trespasser on the track at Eastcote. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
