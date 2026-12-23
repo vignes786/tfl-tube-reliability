@@ -44,12 +44,12 @@
     "lineId": "central",
     "statusSeverity": 9,
     "statusSeverityDescription": "Minor Delays",
-    "reason": "Central Line: Minor delays between North Acton and West Ruislip / Ealing Broadway and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
+    "reason": "Central Line: Minor delays due to train cancellations. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-23T16:35:27Z",
+      "fromDate": "2026-12-23T17:54:27Z",
       "toDate": "2026-12-24T01:29:00Z",
       "isNow": true
      }
@@ -58,7 +58,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Central Line: Minor delays between North Acton and West Ruislip / Ealing Broadway and between Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
+     "description": "Central Line: Minor delays due to train cancellations. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -218,52 +218,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "metropolitan",
-    "statusSeverity": 6,
-    "statusSeverityDescription": "Severe Delays",
-    "reason": "Metropolitan Line: No service between Wembley Park and Aldgate and SEVERE DELAYS on the rest of the line while we fix a signal systems failure at Neasden. Tickets are being accepted on London Buses, Thameslink, Lioness line, Chiltern Railway's, and London Northwestern Railway. Please use the Jubilee line between Wembley Park and Baker Street. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-23T15:21:13Z",
-      "toDate": "2026-12-24T01:29:00Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Metropolitan Line: No service between Wembley Park and Aldgate and SEVERE DELAYS on the rest of the line while we fix a signal systems failure at Neasden. Tickets are being accepted on London Buses, Thameslink, Lioness line, Chiltern Railway's, and London Northwestern Railway. Please use the Jubilee line between Wembley Park and Baker Street. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "metropolitan",
-    "statusSeverity": 3,
-    "statusSeverityDescription": "Part Suspended",
-    "reason": "Metropolitan Line: No service between Wembley Park and Aldgate and SEVERE DELAYS on the rest of the line while we fix a signal systems failure at Neasden. Tickets are being accepted on London Buses, Thameslink, Lioness line, Chiltern Railway's, and London Northwestern Railway. Please use the Jubilee line between Wembley Park and Baker Street. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-23T15:21:13Z",
-      "toDate": "2026-12-23T20:33:49Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Metropolitan Line: No service between Wembley Park and Aldgate and SEVERE DELAYS on the rest of the line while we fix a signal systems failure at Neasden. Tickets are being accepted on London Buses, Thameslink, Lioness line, Chiltern Railway's, and London Northwestern Railway. Please use the Jubilee line between Wembley Park and Baker Street. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
