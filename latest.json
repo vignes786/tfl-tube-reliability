@@ -11,10 +11,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "bakerloo",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Bakerloo Line: Service will resume later this morning.\r\n ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-23T01:15:43Z",
+      "toDate": "2026-12-23T06:26:59Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Bakerloo Line: Service will resume later this morning.\r\n ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -42,15 +59,15 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "central",
-    "statusSeverity": 6,
-    "statusSeverityDescription": "Severe Delays",
-    "reason": "Central Line: Severe delays due to an earlier trespasser on the track at Leytonstone. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia. ",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Central Line: Service will resume later this morning.\r\n ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-22T19:50:58Z",
-      "toDate": "2026-12-23T01:29:00Z",
+      "fromDate": "2026-12-23T01:15:55Z",
+      "toDate": "2026-12-23T06:26:59Z",
       "isNow": true
      }
     ],
@@ -58,7 +75,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Central Line: Severe delays due to an earlier trespasser on the track at Leytonstone. Tickets are being accepted on London Buses, Elizabeth line, Great Western Railway, Chiltern Railway's and Greater Anglia. ",
+     "description": "Central Line: Service will resume later this morning.\r\n ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -93,10 +110,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "circle",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Circle Line: Service will resume later this morning.\r\n ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-23T01:16:04Z",
+      "toDate": "2026-12-23T06:26:59Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Circle Line: Service will resume later this morning.\r\n ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -123,10 +157,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "district",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "District Line: Service will resume later this morning.\r\n ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-23T01:16:12Z",
+      "toDate": "2026-12-23T06:26:59Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "District Line: Service will resume later this morning.\r\n ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -153,10 +204,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "hammersmith-city",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Hammersmith and City Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-23T01:20:11Z",
+      "toDate": "2026-12-23T06:26:59Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Hammersmith and City Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -183,10 +251,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "jubilee",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Jubilee Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-23T01:23:50Z",
+      "toDate": "2026-12-23T06:26:59Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Jubilee Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -219,15 +304,15 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "metropolitan",
-    "statusSeverity": 3,
-    "statusSeverityDescription": "Part Suspended",
-    "reason": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with a trespasser on the track at Eastcote. GOOD SERVICE on the rest of the line. ",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Metropolitan Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-22T23:09:49Z",
-      "toDate": "2026-12-23T02:23:44Z",
+      "fromDate": "2026-12-23T01:20:21Z",
+      "toDate": "2026-12-23T06:26:59Z",
       "isNow": true
      }
     ],
@@ -235,7 +320,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Metropolitan Line: No service between Harrow-on-the-Hill and Uxbridge while we deal with a trespasser on the track at Eastcote. GOOD SERVICE on the rest of the line. ",
+     "description": "Metropolitan Line: Service will resume later this morning. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -265,10 +350,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "northern",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Northern Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-23T01:20:27Z",
+      "toDate": "2026-12-23T06:26:59Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Northern Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -301,15 +403,15 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "piccadilly",
-    "statusSeverity": 3,
-    "statusSeverityDescription": "Part Suspended",
-    "reason": "Piccadilly Line: No service between South Harrow and Uxbridge while we deal with a trespasser on the track at Eastcote. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line. ",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Piccadilly Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-22T23:07:41Z",
-      "toDate": "2026-12-23T02:23:44Z",
+      "fromDate": "2026-12-23T01:21:03Z",
+      "toDate": "2026-12-23T06:26:59Z",
       "isNow": true
      }
     ],
@@ -317,7 +419,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Piccadilly Line: No service between South Harrow and Uxbridge while we deal with a trespasser on the track at Eastcote. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line. ",
+     "description": "Piccadilly Line: Service will resume later this morning. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -352,10 +454,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "victoria",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Victoria Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-23T01:21:38Z",
+      "toDate": "2026-12-23T06:26:59Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Victoria Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -387,10 +506,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "waterloo-city",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Waterloo and City Line: Service will resume at 06:00.\r\n ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-23T00:31:22Z",
+      "toDate": "2026-12-23T06:26:59Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Waterloo and City Line: Service will resume at 06:00.\r\n ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
