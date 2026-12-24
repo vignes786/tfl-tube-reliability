@@ -563,3 +563,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-24T16:41:47Z,piccadilly,Piccadilly,5,Part Closure,PlannedWork,False,2026-12-24T04:30:00Z,2026-12-25T01:29:00Z,"PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
 2026-12-24T16:41:47Z,victoria,Victoria,10,Good Service,,True,,,
 2026-12-24T16:41:47Z,waterloo-city,Waterloo & City,6,Severe Delays,RealTime,True,2026-12-24T10:19:39Z,2026-12-25T01:29:00Z,Waterloo and City Line: Severe delays due to a signal system failure. Tickets are being accepted on London Buses.
+2026-12-24T21:33:13Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2026-12-24T21:33:13Z,central,Central,9,Minor Delays,RealTime,True,2026-12-24T18:06:27Z,2026-12-25T01:29:00Z,Central Line: Minor delays due to train cancellations.
+2026-12-24T21:33:13Z,circle,Circle,10,Good Service,,True,,,
+2026-12-24T21:33:13Z,district,District,5,Part Closure,PlannedWork,False,2026-12-24T04:30:00Z,2026-12-25T01:29:00Z,"DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable."
+2026-12-24T21:33:13Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-24T21:33:13Z,jubilee,Jubilee,6,Severe Delays,RealTime,True,2026-12-24T20:44:58Z,2026-12-25T01:29:00Z,"Jubilee Line: Severe delays due to earlier faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink via any reasonable route."
+2026-12-24T21:33:13Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-24T21:33:13Z,northern,Northern,10,Good Service,,True,,,
+2026-12-24T21:33:13Z,piccadilly,Piccadilly,5,Part Closure,PlannedWork,False,2026-12-24T04:30:00Z,2026-12-25T01:29:00Z,"PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+2026-12-24T21:33:13Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-24T21:33:13Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
