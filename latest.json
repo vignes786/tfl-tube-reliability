@@ -11,10 +11,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "bakerloo",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Bakerloo Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T01:16:10Z",
+      "toDate": "2026-12-24T05:35:09Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Bakerloo Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -42,15 +59,15 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "central",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "Central Line: Minor delays due to train cancellations. ",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Central Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-23T17:54:27Z",
-      "toDate": "2026-12-24T01:29:00Z",
+      "fromDate": "2026-12-24T01:16:20Z",
+      "toDate": "2026-12-24T05:35:09Z",
       "isNow": true
      }
     ],
@@ -58,7 +75,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Central Line: Minor delays due to train cancellations. ",
+     "description": "Central Line: Service will resume later this morning. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -93,10 +110,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "circle",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Circle Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T01:16:29Z",
+      "toDate": "2026-12-24T05:35:09Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Circle Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -123,10 +157,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "district",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "District Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T01:16:39Z",
+      "toDate": "2026-12-24T05:35:09Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "District Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -153,10 +204,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "hammersmith-city",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Hammersmith and City Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T01:17:00Z",
+      "toDate": "2026-12-24T05:35:09Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Hammersmith and City Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -183,10 +251,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "jubilee",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Jubilee Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T01:17:09Z",
+      "toDate": "2026-12-24T05:35:09Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Jubilee Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -218,10 +303,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "metropolitan",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Metropolitan Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T01:17:19Z",
+      "toDate": "2026-12-24T05:35:09Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Metropolitan Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -248,10 +350,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "northern",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Northern Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T01:17:26Z",
+      "toDate": "2026-12-24T05:35:09Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Northern Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -283,10 +402,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "piccadilly",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Piccadilly Line: Service will resume later this morning. There will be no service between Rayners Lane and Uxbridge due to planned engineering work. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T01:18:31Z",
+      "toDate": "2026-12-24T05:35:09Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Piccadilly Line: Service will resume later this morning. There will be no service between Rayners Lane and Uxbridge due to planned engineering work. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -318,10 +454,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "victoria",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Victoria Line: Service will resume later this morning. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T01:18:53Z",
+      "toDate": "2026-12-24T05:35:09Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Victoria Line: Service will resume later this morning. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -353,10 +506,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "waterloo-city",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Waterloo and City Line: Service will resume at 06:00. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T00:30:38Z",
+      "toDate": "2026-12-24T05:35:09Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Waterloo and City Line: Service will resume at 06:00. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],

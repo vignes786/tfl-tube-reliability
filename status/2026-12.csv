@@ -528,3 +528,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-23T22:11:59Z,piccadilly,Piccadilly,10,Good Service,,True,,,
 2026-12-23T22:11:59Z,victoria,Victoria,10,Good Service,,True,,,
 2026-12-23T22:11:59Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
+2026-12-24T02:36:04Z,bakerloo,Bakerloo,20,Service Closed,RealTime,True,2026-12-24T01:16:10Z,2026-12-24T05:35:09Z,Bakerloo Line: Service will resume later this morning.
+2026-12-24T02:36:04Z,central,Central,20,Service Closed,RealTime,True,2026-12-24T01:16:20Z,2026-12-24T05:35:09Z,Central Line: Service will resume later this morning.
+2026-12-24T02:36:04Z,circle,Circle,20,Service Closed,RealTime,True,2026-12-24T01:16:29Z,2026-12-24T05:35:09Z,Circle Line: Service will resume later this morning.
+2026-12-24T02:36:04Z,district,District,20,Service Closed,RealTime,True,2026-12-24T01:16:39Z,2026-12-24T05:35:09Z,District Line: Service will resume later this morning.
+2026-12-24T02:36:04Z,hammersmith-city,Hammersmith & City,20,Service Closed,RealTime,True,2026-12-24T01:17:00Z,2026-12-24T05:35:09Z,Hammersmith and City Line: Service will resume later this morning.
+2026-12-24T02:36:04Z,jubilee,Jubilee,20,Service Closed,RealTime,True,2026-12-24T01:17:09Z,2026-12-24T05:35:09Z,Jubilee Line: Service will resume later this morning.
+2026-12-24T02:36:04Z,metropolitan,Metropolitan,20,Service Closed,RealTime,True,2026-12-24T01:17:19Z,2026-12-24T05:35:09Z,Metropolitan Line: Service will resume later this morning.
+2026-12-24T02:36:04Z,northern,Northern,20,Service Closed,RealTime,True,2026-12-24T01:17:26Z,2026-12-24T05:35:09Z,Northern Line: Service will resume later this morning.
+2026-12-24T02:36:04Z,piccadilly,Piccadilly,20,Service Closed,RealTime,True,2026-12-24T01:18:31Z,2026-12-24T05:35:09Z,Piccadilly Line: Service will resume later this morning. There will be no service between Rayners Lane and Uxbridge due to planned engineering work.
+2026-12-24T02:36:04Z,victoria,Victoria,20,Service Closed,RealTime,True,2026-12-24T01:18:53Z,2026-12-24T05:35:09Z,Victoria Line: Service will resume later this morning.
+2026-12-24T02:36:04Z,waterloo-city,Waterloo & City,20,Service Closed,RealTime,True,2026-12-24T00:30:38Z,2026-12-24T05:35:09Z,Waterloo and City Line: Service will resume at 06:00.
