@@ -539,3 +539,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-24T02:36:04Z,piccadilly,Piccadilly,20,Service Closed,RealTime,True,2026-12-24T01:18:31Z,2026-12-24T05:35:09Z,Piccadilly Line: Service will resume later this morning. There will be no service between Rayners Lane and Uxbridge due to planned engineering work.
 2026-12-24T02:36:04Z,victoria,Victoria,20,Service Closed,RealTime,True,2026-12-24T01:18:53Z,2026-12-24T05:35:09Z,Victoria Line: Service will resume later this morning.
 2026-12-24T02:36:04Z,waterloo-city,Waterloo & City,20,Service Closed,RealTime,True,2026-12-24T00:30:38Z,2026-12-24T05:35:09Z,Waterloo and City Line: Service will resume at 06:00.
+2026-12-24T09:21:50Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2026-12-24T09:21:50Z,central,Central,6,Severe Delays,RealTime,True,2026-12-24T08:55:35Z,2026-12-25T01:29:00Z,"Central Line: Severe delays between White City and Ealing Broadway / West Ruislip due to an earlier faulty train at Bethnal Green. Tickets are being accepted on London Buses, Elizabeth Line and Chiltern services. GOOD SERVICE on the rest of the line."
+2026-12-24T09:21:50Z,circle,Circle,10,Good Service,,True,,,
+2026-12-24T09:21:50Z,district,District,5,Part Closure,PlannedWork,False,2026-12-24T04:30:00Z,2026-12-25T01:29:00Z,"DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable."
+2026-12-24T09:21:50Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-24T09:21:50Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-24T09:21:50Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-24T09:21:50Z,northern,Northern,10,Good Service,,True,,,
+2026-12-24T09:21:50Z,piccadilly,Piccadilly,5,Part Closure,PlannedWork,False,2026-12-24T04:30:00Z,2026-12-25T01:29:00Z,"PICCADILLY LINE: Christmas Eve, 24 December, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+2026-12-24T09:21:50Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-24T09:21:50Z,waterloo-city,Waterloo & City,6,Severe Delays,RealTime,True,2026-12-24T06:54:51Z,2026-12-25T01:29:00Z,Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses.
