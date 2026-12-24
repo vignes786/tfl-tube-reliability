@@ -42,14 +42,14 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "central",
-    "statusSeverity": 6,
-    "statusSeverityDescription": "Severe Delays",
-    "reason": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip due to an earlier faulty train at Bethnal Green. Tickets are being accepted on London Buses, Elizabeth Line and Chiltern services. GOOD SERVICE on the rest of the line. ",
+    "statusSeverity": 9,
+    "statusSeverityDescription": "Minor Delays",
+    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.\r\n ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-24T08:55:35Z",
+      "fromDate": "2026-12-24T11:53:59Z",
       "toDate": "2026-12-25T01:29:00Z",
       "isNow": true
      }
@@ -58,7 +58,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Central Line: Severe delays between White City and Ealing Broadway / West Ruislip due to an earlier faulty train at Bethnal Green. Tickets are being accepted on London Buses, Elizabeth Line and Chiltern services. GOOD SERVICE on the rest of the line. ",
+     "description": "Central Line: Minor delays between North Acton and Ealing Broadway/West Ruislip, and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line.\r\n ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -93,10 +93,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "circle",
+    "statusSeverity": 6,
+    "statusSeverityDescription": "Severe Delays",
+    "reason": "Circle Line: Severe delays due to an obstruction on the track at Gloucester Road. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T16:34:24Z",
+      "toDate": "2026-12-25T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Circle Line: Severe delays due to an obstruction on the track at Gloucester Road. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -142,6 +159,31 @@
      "categoryDescription": "PlannedWork",
      "description": "DISTRICT LINE: Christmas Eve, 24 December, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",
      "created": "2026-12-10T15:03:00Z",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+    "id": 0,
+    "lineId": "district",
+    "statusSeverity": 6,
+    "statusSeverityDescription": "Severe Delays",
+    "reason": "District Line: No service between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. SEVERE DELAYS between Earl's Court and Barking eastbound only due to an obstruction on the track at Gloucester Road.  GOOD SERVICE on the rest of the line. ",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T16:38:15Z",
+      "toDate": "2026-12-25T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "District Line: No service between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. SEVERE DELAYS between Earl's Court and Barking eastbound only due to an obstruction on the track at Gloucester Road.  GOOD SERVICE on the rest of the line. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -201,10 +243,52 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "jubilee",
+    "statusSeverity": 6,
+    "statusSeverityDescription": "Severe Delays",
+    "reason": "Jubilee Line: No service between Green Park and Stratford and SERVE DELAYS on the rest of the line while we fix faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink services via any reasonable route. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T16:23:16Z",
+      "toDate": "2026-12-25T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Jubilee Line: No service between Green Park and Stratford and SERVE DELAYS on the rest of the line while we fix faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink services via any reasonable route. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+    "id": 0,
+    "lineId": "jubilee",
+    "statusSeverity": 3,
+    "statusSeverityDescription": "Part Suspended",
+    "reason": "Jubilee Line: No service between Green Park and Stratford and SERVE DELAYS on the rest of the line while we fix faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink services via any reasonable route. ",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-24T16:23:16Z",
+      "toDate": "2026-12-24T19:40:27Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Jubilee Line: No service between Green Park and Stratford and SERVE DELAYS on the rest of the line while we fix faulty platform edge doors at Canada Water. Tickets are being accepted on London Buses, Mildmay line, DLR, Elizabeth line, C2C, Southeastern and Thameslink services via any reasonable route. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
@@ -392,12 +476,12 @@
     "lineId": "waterloo-city",
     "statusSeverity": 6,
     "statusSeverityDescription": "Severe Delays",
-    "reason": "Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses. ",
+    "reason": "Waterloo and City Line: Severe delays due to a signal system failure. Tickets are being accepted on London Buses. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-24T06:54:51Z",
+      "fromDate": "2026-12-24T10:19:39Z",
       "toDate": "2026-12-25T01:29:00Z",
       "isNow": true
      }
@@ -406,7 +490,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Waterloo and City Line: Severe delays while we fix a signal system failure. Tickets are being accepted on London Buses. ",
+     "description": "Waterloo and City Line: Severe delays due to a signal system failure. Tickets are being accepted on London Buses. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
