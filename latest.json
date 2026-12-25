@@ -33,31 +33,6 @@
      "affectedRoutes": [],
      "affectedStops": []
     }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "bakerloo",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Bakerloo Line: Service closed. Service will resume after 07:00 on 26 December. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-24T23:59:24Z",
-      "toDate": "2026-12-25T04:48:03Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Bakerloo Line: Service closed. Service will resume after 07:00 on 26 December. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
    }
   ],
   "routeSections": [],
@@ -103,31 +78,6 @@
      "categoryDescription": "PlannedWork",
      "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
      "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "central",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Central Line: Service closed. Service will resume after 07:00 on 26 December. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-24T23:59:32Z",
-      "toDate": "2026-12-25T04:48:03Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Central Line: Service closed. Service will resume after 07:00 on 26 December. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -184,31 +134,6 @@
      "affectedRoutes": [],
      "affectedStops": []
     }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "circle",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Circle Line: Service closed. Service will resume after 07:00 on 26 December. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-24T23:59:37Z",
-      "toDate": "2026-12-25T04:48:03Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Circle Line: Service closed. Service will resume after 07:00 on 26 December. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
    }
   ],
   "routeSections": [],
@@ -254,31 +179,6 @@
      "categoryDescription": "PlannedWork",
      "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
      "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "district",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "District Line: Service closed. Service will resume after 07:00 on 26 December. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-24T23:59:49Z",
-      "toDate": "2026-12-25T04:48:03Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "District Line: Service closed. Service will resume after 07:00 on 26 December. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -330,31 +230,6 @@
      "affectedRoutes": [],
      "affectedStops": []
     }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "hammersmith-city",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Hammersmith and City Line: Service closed. Service will resume after 07:00 on 26 December. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T00:00:07Z",
-      "toDate": "2026-12-25T04:48:03Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Hammersmith and City Line: Service closed. Service will resume after 07:00 on 26 December. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
    }
   ],
   "routeSections": [],
@@ -400,31 +275,6 @@
      "categoryDescription": "PlannedWork",
      "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
      "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "jubilee",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Jubilee Line: Service closed. Service will resume after 07:00 on 26 December. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T00:00:13Z",
-      "toDate": "2026-12-25T04:48:03Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Jubilee Line: Service closed. Service will resume after 07:00 on 26 December. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -481,31 +331,6 @@
      "affectedRoutes": [],
      "affectedStops": []
     }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "metropolitan",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Metropolitan Line: Service closed. Service will resume after 07:00 on 26 December. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T00:00:20Z",
-      "toDate": "2026-12-25T04:48:03Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Metropolitan Line: Service closed. Service will resume after 07:00 on 26 December. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
    }
   ],
   "routeSections": [],
@@ -551,31 +376,6 @@
      "categoryDescription": "PlannedWork",
      "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
      "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "northern",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Northern Line: Service closed. Service will resume after 07:00 on 26 December. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T00:00:28Z",
-      "toDate": "2026-12-25T04:48:03Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Northern Line: Service closed. Service will resume after 07:00 on 26 December. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -632,31 +432,6 @@
      "affectedRoutes": [],
      "affectedStops": []
     }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "piccadilly",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Piccadilly Line: Service closed. Service will resume after 07:00 on 26 December. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T00:02:33Z",
-      "toDate": "2026-12-25T04:48:03Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Piccadilly Line: Service closed. Service will resume after 07:00 on 26 December. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
    }
   ],
   "routeSections": [],
@@ -707,31 +482,6 @@
      "categoryDescription": "PlannedWork",
      "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
      "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "victoria",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Victoria Line: Service closed. Service will resume after 07:00 on 26 December. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T00:03:39Z",
-      "toDate": "2026-12-25T04:48:03Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Victoria Line: Service closed. Service will resume after 07:00 on 26 December. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -793,23 +543,24 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "waterloo-city",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Waterloo and City Line: Service closed.  ",
+    "statusSeverity": 4,
+    "statusSeverityDescription": "Planned Closure",
+    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T00:05:19Z",
-      "toDate": "2026-12-25T04:48:03Z",
-      "isNow": true
+      "fromDate": "2026-12-25T04:15:00Z",
+      "toDate": "2026-12-25T23:59:00Z",
+      "isNow": false
      }
     ],
     "disruption": {
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Waterloo and City Line: Service closed.  ",
+     "category": "Information",
+     "categoryDescription": "Information",
+     "description": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",
+     "created": "2026-01-04T01:21:00Z",
      "affectedRoutes": [],
      "affectedStops": []
     }
