@@ -11,27 +11,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "bakerloo",
-    "statusSeverity": 3,
-    "statusSeverityDescription": "Part Suspended",
-    "reason": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone due to a late finish of Network Rail engineering work at Harrow & Wealdstone. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-26T07:00:10Z",
-      "toDate": "2026-12-26T10:12:10Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Bakerloo Line: No service between Stonebridge Park and Harrow & Wealdstone due to a late finish of Network Rail engineering work at Harrow & Wealdstone. Tickets will be accepted on London Buses. GOOD SERVICE on the rest of the line. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
