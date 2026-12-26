@@ -11,28 +11,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "bakerloo",
-    "statusSeverity": 4,
-    "statusSeverityDescription": "Planned Closure",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T01:30:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-     "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -59,28 +41,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "central",
-    "statusSeverity": 4,
-    "statusSeverityDescription": "Planned Closure",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T01:30:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-     "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -112,28 +76,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "circle",
-    "statusSeverity": 4,
-    "statusSeverityDescription": "Planned Closure",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T01:30:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-     "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -160,28 +106,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "district",
-    "statusSeverity": 4,
-    "statusSeverityDescription": "Planned Closure",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T01:30:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-     "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -208,28 +136,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "hammersmith-city",
-    "statusSeverity": 4,
-    "statusSeverityDescription": "Planned Closure",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T01:30:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-     "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -256,28 +166,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "jubilee",
-    "statusSeverity": 4,
-    "statusSeverityDescription": "Planned Closure",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T01:30:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-     "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -309,28 +201,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "metropolitan",
-    "statusSeverity": 4,
-    "statusSeverityDescription": "Planned Closure",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T01:30:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-     "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -357,28 +231,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "northern",
-    "statusSeverity": 4,
-    "statusSeverityDescription": "Planned Closure",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T01:30:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-     "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -410,28 +266,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "piccadilly",
-    "statusSeverity": 4,
-    "statusSeverityDescription": "Planned Closure",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T01:30:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-     "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -463,28 +301,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "victoria",
-    "statusSeverity": 4,
-    "statusSeverityDescription": "Planned Closure",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T01:30:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-     "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -519,39 +339,13 @@
     "lineId": "waterloo-city",
     "statusSeverity": 4,
     "statusSeverityDescription": "Planned Closure",
-    "reason": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T01:30:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "LONDON UNDERGROUND: Christmas Day, 25 December, no service on any line. Services resume on Boxing Day morning to a revised Sunday timetable. No Night Tube services operate on Christmas Eve or Boxing Day.",
-     "created": "2026-11-17T11:48:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "waterloo-city",
-    "statusSeverity": 4,
-    "statusSeverityDescription": "Planned Closure",
     "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-25T04:15:00Z",
-      "toDate": "2026-12-25T23:59:00Z",
+      "fromDate": "2026-12-26T00:00:00Z",
+      "toDate": "2026-12-26T01:14:00Z",
       "isNow": false
      }
     ],
