@@ -11,27 +11,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "bakerloo",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Bakerloo Line: Service will resume later this morning. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-28T00:40:58Z",
-      "toDate": "2026-12-28T06:00:39Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Bakerloo Line: Service will resume later this morning. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -58,27 +41,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "central",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Central Line: Service will resume later this morning. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-28T00:41:21Z",
-      "toDate": "2026-12-28T06:00:39Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Central Line: Service will resume later this morning. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -110,27 +76,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "circle",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Circle Line: Service will resume later this morning. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-28T00:41:27Z",
-      "toDate": "2026-12-28T06:00:39Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Circle Line: Service will resume later this morning. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -205,31 +154,6 @@
      "affectedRoutes": [],
      "affectedStops": []
     }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "district",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "District Line: Service will resume later this morning. There will be no service between East Ham and Barking eastbound only and between Upney and East Ham westbound only due to planned engineering work. NO SERVICE between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-28T00:49:11Z",
-      "toDate": "2026-12-28T06:00:39Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "District Line: Service will resume later this morning. There will be no service between East Ham and Barking eastbound only and between Upney and East Ham westbound only due to planned engineering work. NO SERVICE between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
    }
   ],
   "routeSections": [],
@@ -278,31 +202,6 @@
      "affectedRoutes": [],
      "affectedStops": []
     }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "hammersmith-city",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Hammersmith and City Line: Service will resume later this morning. There will be no service between Moorgate and Barking due to planned engineering work.  ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-28T00:45:41Z",
-      "toDate": "2026-12-28T06:00:39Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Hammersmith and City Line: Service will resume later this morning. There will be no service between Moorgate and Barking due to planned engineering work.  ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
    }
   ],
   "routeSections": [],
@@ -329,27 +228,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "jubilee",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Jubilee Line: Service will resume later this morning. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-28T00:45:51Z",
-      "toDate": "2026-12-28T06:00:39Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Jubilee Line: Service will resume later this morning. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -381,27 +263,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "metropolitan",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Metropolitan Line: Service will resume later this morning. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-28T00:45:58Z",
-      "toDate": "2026-12-28T06:00:39Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Metropolitan Line: Service will resume later this morning. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -428,27 +293,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "northern",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Northern Line: Service will resume later this morning. ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-28T00:46:06Z",
-      "toDate": "2026-12-28T06:00:39Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Northern Line: Service will resume later this morning. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
@@ -499,31 +347,6 @@
      "categoryDescription": "PlannedWork",
      "description": "PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead.",
      "created": "2026-11-17T12:20:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "piccadilly",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Piccadilly Line: Service will resume later this morning. There will be no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use the Metropolitan line to complete your journey. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-28T00:48:52Z",
-      "toDate": "2026-12-28T06:00:39Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Piccadilly Line: Service will resume later this morning. There will be no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use the Metropolitan line to complete your journey. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -620,23 +443,24 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "waterloo-city",
-    "statusSeverity": 20,
-    "statusSeverityDescription": "Service Closed",
-    "reason": "Waterloo and City Line: No service on the entire line due to our amended Christmas timetable. Service will resume at 06:00 on Tuesday, 29 December. ",
+    "statusSeverity": 4,
+    "statusSeverityDescription": "Planned Closure",
+    "reason": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-28T00:54:45Z",
-      "toDate": "2026-12-28T06:00:39Z",
-      "isNow": true
+      "fromDate": "2026-12-28T04:15:00Z",
+      "toDate": "2026-12-28T23:59:00Z",
+      "isNow": false
      }
     ],
     "disruption": {
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Waterloo and City Line: No service on the entire line due to our amended Christmas timetable. Service will resume at 06:00 on Tuesday, 29 December. ",
+     "category": "Information",
+     "categoryDescription": "Information",
+     "description": "Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day.",
+     "created": "2026-01-04T01:21:00Z",
      "affectedRoutes": [],
      "affectedStops": []
     }
