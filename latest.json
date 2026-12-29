@@ -44,12 +44,12 @@
     "lineId": "central",
     "statusSeverity": 9,
     "statusSeverityDescription": "Minor Delays",
-    "reason": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
+    "reason": "Central Line: Minor delays between White City and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-29T09:06:43Z",
+      "fromDate": "2026-12-29T19:34:50Z",
       "toDate": "2026-12-30T01:29:00Z",
       "isNow": true
      }
@@ -58,7 +58,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Central Line: Minor delays between North Acton and Ealing Broadway / West Ruislip and between, Leytonstone and Epping / Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
+     "description": "Central Line: Minor delays between White City and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -171,31 +171,6 @@
      "affectedRoutes": [],
      "affectedStops": []
     }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "district",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "District Line: No service between East Ham and Barking eastbound only and between Upney and East Ham westbound only due to planned engineering work. NO SERVICE between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. MINOR DELAYS between Tower Hill and Earl's Court westbound only, due to an earlier faulty train at Cannon Street. GOOD SERVICE on the rest of the line. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-29T11:53:35Z",
-      "toDate": "2026-12-30T01:29:00Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "District Line: No service between East Ham and Barking eastbound only and between Upney and East Ham westbound only due to planned engineering work. NO SERVICE between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. MINOR DELAYS between Tower Hill and Earl's Court westbound only, due to an earlier faulty train at Cannon Street. GOOD SERVICE on the rest of the line. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
    }
   ],
   "routeSections": [],
@@ -270,52 +245,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "jubilee",
-    "statusSeverity": 6,
-    "statusSeverityDescription": "Severe Delays",
-    "reason": "Jubilee Line: No service between North Greenwich and Stratford while we fix a faulty train at West Ham. Tickets being accepted on London Buses, Elizabeth line, Mildmay line, DLR, C2C, Southeastern and Thameslink services. SEVERE DELAYS on the rest of the line.  ",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-29T12:00:36Z",
-      "toDate": "2026-12-30T01:29:00Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Jubilee Line: No service between North Greenwich and Stratford while we fix a faulty train at West Ham. Tickets being accepted on London Buses, Elizabeth line, Mildmay line, DLR, C2C, Southeastern and Thameslink services. SEVERE DELAYS on the rest of the line.  ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "jubilee",
-    "statusSeverity": 3,
-    "statusSeverityDescription": "Part Suspended",
-    "reason": "Jubilee Line: No service between North Greenwich and Stratford while we fix a faulty train at West Ham. Tickets being accepted on London Buses, Elizabeth line, Mildmay line, DLR, C2C, Southeastern and Thameslink services. SEVERE DELAYS on the rest of the line.  ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-29T12:00:36Z",
-      "toDate": "2026-12-29T15:04:20Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Jubilee Line: No service between North Greenwich and Stratford while we fix a faulty train at West Ham. Tickets being accepted on London Buses, Elizabeth line, Mildmay line, DLR, C2C, Southeastern and Thameslink services. SEVERE DELAYS on the rest of the line.  ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
