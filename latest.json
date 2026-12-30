@@ -44,13 +44,13 @@
     "lineId": "central",
     "statusSeverity": 9,
     "statusSeverityDescription": "Minor Delays",
-    "reason": "Central Line: Minor delays between White City and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
+    "reason": "Central Line: Minor delays due to train cancellations.  ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-29T19:34:50Z",
-      "toDate": "2026-12-30T01:29:00Z",
+      "fromDate": "2026-12-29T21:02:35Z",
+      "toDate": "2026-12-31T01:29:00Z",
       "isNow": true
      }
     ],
@@ -58,7 +58,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Central Line: Minor delays between White City and Ealing Broadway/West Ruislip and between Leytonstone and Epping/Hainault via Newbury Park due to train cancellations. GOOD SERVICE on the rest of the line. ",
+     "description": "Central Line: Minor delays due to train cancellations.  ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -168,6 +168,31 @@
      "categoryDescription": "PlannedWork",
      "description": "DISTRICT LINE: Boxing Day, 26 December to New Years Day, 1 January, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",
      "created": "2026-12-10T14:59:00Z",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
+   },
+   {
+    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
+    "id": 0,
+    "lineId": "district",
+    "statusSeverity": 9,
+    "statusSeverityDescription": "Minor Delays",
+    "reason": "District Line: No service between East Ham and Barking eastbound only and between Upney and East Ham westbound only due to planned engineering work. NO SERVICE between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. MINOR DELAYS between Turnham Green and Richmond while we fix a signal failure at Richmond. GOOD SERVICE on the rest of the line. ",
+    "created": "0001-01-01T00:00:00",
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-30T00:06:27Z",
+      "toDate": "2026-12-31T01:29:00Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "District Line: No service between East Ham and Barking eastbound only and between Upney and East Ham westbound only due to planned engineering work. NO SERVICE between Earl's Court and Kensington (Olympia) due to our amended Christmas timetable. MINOR DELAYS between Turnham Green and Richmond while we fix a signal failure at Richmond. GOOD SERVICE on the rest of the line. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -433,10 +458,27 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "statusSeverity": 10,
-    "statusSeverityDescription": "Good Service",
+    "lineId": "waterloo-city",
+    "statusSeverity": 20,
+    "statusSeverityDescription": "Service Closed",
+    "reason": "Waterloo and City Line: Service will resume at 06:00. ",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": []
+    "validityPeriods": [
+     {
+      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
+      "fromDate": "2026-12-30T00:31:01Z",
+      "toDate": "2026-12-30T04:01:04Z",
+      "isNow": true
+     }
+    ],
+    "disruption": {
+     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Waterloo and City Line: Service will resume at 06:00. ",
+     "affectedRoutes": [],
+     "affectedStops": []
+    }
    }
   ],
   "routeSections": [],
