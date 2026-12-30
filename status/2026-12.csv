@@ -871,3 +871,14 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2026-12-30T07:51:56Z,piccadilly,Piccadilly,5,Part Closure,PlannedWork,False,2026-12-26T04:30:00Z,2027-01-04T01:29:00Z,"PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
 2026-12-30T07:51:56Z,victoria,Victoria,10,Good Service,,True,,,
 2026-12-30T07:51:56Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,
+2026-12-30T15:41:10Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2026-12-30T15:41:10Z,central,Central,10,Good Service,,True,,,
+2026-12-30T15:41:10Z,circle,Circle,10,Good Service,,True,,,
+2026-12-30T15:41:10Z,district,District,10,Good Service,,True,,,
+2026-12-30T15:41:10Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2026-12-30T15:41:10Z,jubilee,Jubilee,10,Good Service,,True,,,
+2026-12-30T15:41:10Z,metropolitan,Metropolitan,10,Good Service,,True,,,
+2026-12-30T15:41:10Z,northern,Northern,10,Good Service,,True,,,
+2026-12-30T15:41:10Z,piccadilly,Piccadilly,5,Part Closure,PlannedWork,False,2026-12-26T04:30:00Z,2027-01-04T01:29:00Z,"PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+2026-12-30T15:41:10Z,victoria,Victoria,10,Good Service,,True,,,
+2026-12-30T15:41:10Z,waterloo-city,Waterloo & City,10,Good Service,,True,,,

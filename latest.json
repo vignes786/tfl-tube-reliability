@@ -106,28 +106,10 @@
    {
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
-    "lineId": "district",
-    "statusSeverity": 5,
-    "statusSeverityDescription": "Part Closure",
-    "reason": "DISTRICT LINE: Boxing Day, 26 December to New Years Day, 1 January, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",
+    "statusSeverity": 10,
+    "statusSeverityDescription": "Good Service",
     "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2026-12-26T04:30:00Z",
-      "toDate": "2027-01-02T01:29:00Z",
-      "isNow": false
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "DISTRICT LINE: Boxing Day, 26 December to New Years Day, 1 January, no service between Earls Court and Kensington (Olympia) due to our amended Christmas timetable.",
-     "created": "2026-12-10T14:59:00Z",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
+    "validityPeriods": []
    }
   ],
   "routeSections": [],
