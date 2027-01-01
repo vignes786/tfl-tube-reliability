@@ -42,14 +42,14 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "central",
-    "statusSeverity": 6,
-    "statusSeverityDescription": "Severe Delays",
-    "reason": "Central Line: No service between White City and Ealing Broadway / West Ruislip and SEVERE DELAYS on the rest of the line while we fix a faulty train at North Acton. ",
+    "statusSeverity": 9,
+    "statusSeverityDescription": "Minor Delays",
+    "reason": "Central Line: Minor delays due to an earlier faulty train at North Acton. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2027-01-01T02:50:36Z",
+      "fromDate": "2027-01-01T05:51:04Z",
       "toDate": "2027-01-02T01:29:00Z",
       "isNow": true
      }
@@ -58,32 +58,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Central Line: No service between White City and Ealing Broadway / West Ruislip and SEVERE DELAYS on the rest of the line while we fix a faulty train at North Acton. ",
-     "affectedRoutes": [],
-     "affectedStops": []
-    }
-   },
-   {
-    "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
-    "id": 0,
-    "lineId": "central",
-    "statusSeverity": 3,
-    "statusSeverityDescription": "Part Suspended",
-    "reason": "Central Line: No service between White City and Ealing Broadway / West Ruislip and SEVERE DELAYS on the rest of the line while we fix a faulty train at North Acton. ",
-    "created": "0001-01-01T00:00:00",
-    "validityPeriods": [
-     {
-      "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2027-01-01T02:50:36Z",
-      "toDate": "2027-01-01T05:58:56Z",
-      "isNow": true
-     }
-    ],
-    "disruption": {
-     "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "RealTime",
-     "categoryDescription": "RealTime",
-     "description": "Central Line: No service between White City and Ealing Broadway / West Ruislip and SEVERE DELAYS on the rest of the line while we fix a faulty train at North Acton. ",
+     "description": "Central Line: Minor delays due to an earlier faulty train at North Acton. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -244,24 +219,23 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "metropolitan",
-    "statusSeverity": 5,
-    "statusSeverityDescription": "Part Closure",
-    "reason": "METROPOLITAN LINE: New Years Day, 1 January, between 0200 and 0900, no service between Baker Street and Aldgate. Use CIRCLE and HAMMERSMITH & CITY LINE services instead.",
+    "statusSeverity": 9,
+    "statusSeverityDescription": "Minor Delays",
+    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2027-01-01T02:00:00Z",
-      "toDate": "2027-01-01T09:00:00Z",
-      "isNow": false
+      "fromDate": "2027-01-01T09:44:40Z",
+      "toDate": "2027-01-02T01:29:00Z",
+      "isNow": true
      }
     ],
     "disruption": {
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
-     "category": "PlannedWork",
-     "categoryDescription": "PlannedWork",
-     "description": "METROPOLITAN LINE: New Years Day, 1 January, between 0200 and 0900, no service between Baker Street and Aldgate. Use CIRCLE and HAMMERSMITH & CITY LINE services instead.",
-     "created": "2026-11-18T15:10:00Z",
+     "category": "RealTime",
+     "categoryDescription": "RealTime",
+     "description": "Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -448,8 +422,8 @@
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2027-01-01T00:00:00Z",
-      "toDate": "2027-01-01T04:14:00Z",
+      "fromDate": "2027-01-01T04:15:00Z",
+      "toDate": "2027-01-01T23:59:00Z",
       "isNow": false
      }
     ],

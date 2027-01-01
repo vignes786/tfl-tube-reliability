@@ -12,3 +12,15 @@ snapshot_utc,line_id,line_name,status_severity,status_description,category,is_no
 2027-01-01T02:59:53Z,victoria,Victoria,10,Good Service,,True,,,
 2027-01-01T02:59:53Z,waterloo-city,Waterloo & City,4,Planned Closure,PlannedWork,False,2026-12-31T04:30:00Z,2027-01-04T01:29:00Z,"WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
 2027-01-01T02:59:53Z,waterloo-city,Waterloo & City,4,Planned Closure,Information,False,2027-01-01T00:00:00Z,2027-01-01T04:14:00Z,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
+2027-01-01T10:49:05Z,bakerloo,Bakerloo,10,Good Service,,True,,,
+2027-01-01T10:49:05Z,central,Central,9,Minor Delays,RealTime,True,2027-01-01T05:51:04Z,2027-01-02T01:29:00Z,Central Line: Minor delays due to an earlier faulty train at North Acton.
+2027-01-01T10:49:05Z,circle,Circle,10,Good Service,,True,,,
+2027-01-01T10:49:05Z,district,District,10,Good Service,,True,,,
+2027-01-01T10:49:05Z,hammersmith-city,Hammersmith & City,10,Good Service,,True,,,
+2027-01-01T10:49:05Z,jubilee,Jubilee,10,Good Service,,True,,,
+2027-01-01T10:49:05Z,metropolitan,Metropolitan,9,Minor Delays,RealTime,True,2027-01-01T09:44:40Z,2027-01-02T01:29:00Z,Metropolitan Line: Minor delays between Moor Park and Watford due to train cancellations. GOOD SERVICE on the rest of the line.
+2027-01-01T10:49:05Z,northern,Northern,10,Good Service,,True,,,
+2027-01-01T10:49:05Z,piccadilly,Piccadilly,5,Part Closure,PlannedWork,False,2026-12-26T04:30:00Z,2027-01-04T01:29:00Z,"PICCADILLY LINE: Boxing Day, 26 December to Sunday 3 January, no service between Rayners Lane and Uxbridge due to our amended Christmas timetable. Please use METROPOLITAN LINE services instead."
+2027-01-01T10:49:05Z,victoria,Victoria,10,Good Service,,True,,,
+2027-01-01T10:49:05Z,waterloo-city,Waterloo & City,4,Planned Closure,PlannedWork,False,2026-12-31T04:30:00Z,2027-01-04T01:29:00Z,"WATERLOO & CITY LINE: Thursday 31 December to Sunday 3 January, no service on the line."
+2027-01-01T10:49:05Z,waterloo-city,Waterloo & City,4,Planned Closure,Information,False,2027-01-01T04:15:00Z,2027-01-01T23:59:00Z,"Waterloo & City line: service operates 0600 until 0030, Monday to Friday only. There is no service on Saturdays, Sundays and on bank/public holidays. Services finish at around 2320 Christmas Eve. The line does not run from Christmas Day, 25 December to Monday 28 December, or on New Years Eve and New Years Day."
