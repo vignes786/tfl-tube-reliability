@@ -12,15 +12,15 @@
     "$type": "Tfl.Api.Presentation.Entities.LineStatus, Tfl.Api.Presentation.Entities",
     "id": 0,
     "lineId": "bakerloo",
-    "statusSeverity": 9,
-    "statusSeverityDescription": "Minor Delays",
-    "reason": "Bakerloo Line: Minor delays due to train cancellations. ",
+    "statusSeverity": 6,
+    "statusSeverityDescription": "Severe Delays",
+    "reason": "Bakerloo Line: Severe delays due to train cancellations. London Buses, Lioness line, London Northwestern Railway and Thameslink are accepting valid tickets via any reasonable route. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2027-01-01T16:08:10Z",
-      "toDate": "2027-01-02T01:29:00Z",
+      "fromDate": "2027-01-01T21:03:32Z",
+      "toDate": "2027-01-03T01:29:00Z",
       "isNow": true
      }
     ],
@@ -28,7 +28,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Bakerloo Line: Minor delays due to train cancellations. ",
+     "description": "Bakerloo Line: Severe delays due to train cancellations. London Buses, Lioness line, London Northwestern Railway and Thameslink are accepting valid tickets via any reasonable route. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -221,13 +221,13 @@
     "lineId": "metropolitan",
     "statusSeverity": 9,
     "statusSeverityDescription": "Minor Delays",
-    "reason": "Metropolitan Line: Minor delays between Moor Park and Watford due to an earlier faulty train. GOOD SERVICE on the rest of the line. ",
+    "reason": "Metropolitan Line: Minor delays between Amersham and Moor Park. The next Southbound train from Amersham will be at 00.19. GOOD SERVICE on the rest of the line. ",
     "created": "0001-01-01T00:00:00",
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2027-01-01T18:17:40Z",
-      "toDate": "2027-01-02T01:29:00Z",
+      "fromDate": "2027-01-01T23:24:53Z",
+      "toDate": "2027-01-03T01:29:00Z",
       "isNow": true
      }
     ],
@@ -235,7 +235,7 @@
      "$type": "Tfl.Api.Presentation.Entities.Disruption, Tfl.Api.Presentation.Entities",
      "category": "RealTime",
      "categoryDescription": "RealTime",
-     "description": "Metropolitan Line: Minor delays between Moor Park and Watford due to an earlier faulty train. GOOD SERVICE on the rest of the line. ",
+     "description": "Metropolitan Line: Minor delays between Amersham and Moor Park. The next Southbound train from Amersham will be at 00.19. GOOD SERVICE on the rest of the line. ",
      "affectedRoutes": [],
      "affectedStops": []
     }
@@ -422,8 +422,8 @@
     "validityPeriods": [
      {
       "$type": "Tfl.Api.Presentation.Entities.ValidityPeriod, Tfl.Api.Presentation.Entities",
-      "fromDate": "2027-01-01T04:15:00Z",
-      "toDate": "2027-01-01T23:59:00Z",
+      "fromDate": "2027-01-02T00:00:00Z",
+      "toDate": "2027-01-02T01:14:00Z",
       "isNow": false
      }
     ],
